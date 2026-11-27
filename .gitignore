@@ -1,0 +1,15 @@
+# Upstream verl checkouts (unmodified): verl @ 2781c1e4 (main), verl-v080 @ v0.8.0
+verl/
+verl-v080/
+
+# Large raw outputs: wandb run files and per-sample eval generations
+results/wandb/
+results/**/raw/
+
+# Local tool settings
+.claude/settings.local.json
+
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+tensorboard_log/

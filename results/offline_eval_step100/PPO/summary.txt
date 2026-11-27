@@ -1,0 +1,6 @@
+Merged 8 shards into ${PROJECT_DIR}/results/offline_eval_step100/PPO/PPO_merged.json
+PPO   math500/1       n= 43 pass@1=88.95% trunc= 2.91% p50/p95=1135/3717
+PPO   math500/2       n= 90 pass@1=82.08% trunc= 2.08% p50/p95=1302/4255
+PPO   math500/3       n=105 pass@1=77.98% trunc= 7.02% p50/p95=1590/16384
+PPO   math500/4       n=128 pass@1=66.60% trunc=11.43% p50/p95=2152/16384
+PPO   math500/5       n=134 pass@1=41.88% trunc=19.03% p50/p95=3471/16384

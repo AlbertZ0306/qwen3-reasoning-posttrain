@@ -1,0 +1,12 @@
+{
+  "started_at": "2026-09-01T00:52:22+08:00",
+  "safe_deadline": "2026-09-01T09:20:00+08:00",
+  "hard_deadline": "2026-09-01T09:40:00+08:00",
+  "start_cutoff": "2026-09-01T09:00:00+08:00",
+  "models": ["SFT-20k", "GRPO-100", "PPO-100", "DAPO-100"],
+  "temperature": 1.0,
+  "top_p": 1.0,
+  "enable_thinking": true,
+  "seed": 0,
+  "layout": "two independent row shards per model; one GPU per shard"
+}

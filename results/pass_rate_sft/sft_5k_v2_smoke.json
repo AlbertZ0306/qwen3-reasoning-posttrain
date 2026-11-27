@@ -1,0 +1,172 @@
+[
+  {
+    "bucket": "math500",
+    "kind": "eval",
+    "level": 1,
+    "n_prompts": 1,
+    "pass@1": 1.0,
+    "pass@1_lenient": 1.0,
+    "fmt_loss": 0.0,
+    "all_pass": 1.0,
+    "all_fail": 0.0,
+    "trunc": 0.0,
+    "len_p50": 1995,
+    "len_p95": 3096,
+    "len_p99": 3096,
+    "len_max": 3096,
+    "_raw": {
+      "n": 4,
+      "strict": [
+        4
+      ],
+      "lenient": [
+        4
+      ],
+      "trunc": 0,
+      "lens": [
+        1467,
+        1995,
+        3096,
+        1884
+      ]
+    },
+    "eff@4": 0.0,
+    "eff_len@4": 0.0
+  },
+  {
+    "bucket": "math500",
+    "kind": "eval",
+    "level": 2,
+    "n_prompts": 1,
+    "pass@1": 0.0,
+    "pass@1_lenient": 0.25,
+    "fmt_loss": 0.25,
+    "all_pass": 0.0,
+    "all_fail": 1.0,
+    "trunc": 0.25,
+    "len_p50": 3589,
+    "len_p95": 8192,
+    "len_p99": 8192,
+    "len_max": 8192,
+    "_raw": {
+      "n": 4,
+      "strict": [
+        0
+      ],
+      "lenient": [
+        1
+      ],
+      "trunc": 1,
+      "lens": [
+        1,
+        8192,
+        3589,
+        3324
+      ]
+    },
+    "eff@4": 0.0,
+    "eff_len@4": 1.0
+  },
+  {
+    "bucket": "math500",
+    "kind": "eval",
+    "level": 3,
+    "n_prompts": 1,
+    "pass@1": 1.0,
+    "pass@1_lenient": 1.0,
+    "fmt_loss": 0.0,
+    "all_pass": 1.0,
+    "all_fail": 0.0,
+    "trunc": 0.0,
+    "len_p50": 1837,
+    "len_p95": 2275,
+    "len_p99": 2275,
+    "len_max": 2275,
+    "_raw": {
+      "n": 4,
+      "strict": [
+        4
+      ],
+      "lenient": [
+        4
+      ],
+      "trunc": 0,
+      "lens": [
+        1837,
+        1490,
+        908,
+        2275
+      ]
+    },
+    "eff@4": 0.0,
+    "eff_len@4": 0.0
+  },
+  {
+    "bucket": "math500",
+    "kind": "eval",
+    "level": 4,
+    "n_prompts": 1,
+    "pass@1": 0.0,
+    "pass@1_lenient": 0.0,
+    "fmt_loss": 0.0,
+    "all_pass": 0.0,
+    "all_fail": 1.0,
+    "trunc": 0.5,
+    "len_p50": 8192,
+    "len_p95": 8192,
+    "len_p99": 8192,
+    "len_max": 8192,
+    "_raw": {
+      "n": 4,
+      "strict": [
+        0
+      ],
+      "lenient": [
+        0
+      ],
+      "trunc": 2,
+      "lens": [
+        3378,
+        7447,
+        8192,
+        8192
+      ]
+    },
+    "eff@4": 0.0,
+    "eff_len@4": 0.0
+  },
+  {
+    "bucket": "math500",
+    "kind": "eval",
+    "level": 5,
+    "n_prompts": 1,
+    "pass@1": 0.5,
+    "pass@1_lenient": 0.5,
+    "fmt_loss": 0.0,
+    "all_pass": 0.0,
+    "all_fail": 0.0,
+    "trunc": 0.0,
+    "len_p50": 3050,
+    "len_p95": 4995,
+    "len_p99": 4995,
+    "len_max": 4995,
+    "_raw": {
+      "n": 4,
+      "strict": [
+        2
+      ],
+      "lenient": [
+        2
+      ],
+      "trunc": 0,
+      "lens": [
+        1,
+        3050,
+        1,
+        4995
+      ]
+    },
+    "eff@4": 1.0,
+    "eff_len@4": 1.0
+  }
+]

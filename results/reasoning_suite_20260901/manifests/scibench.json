@@ -1,0 +1,4160 @@
+{
+  "dataset": "scibench",
+  "repository": "xw27/scibench",
+  "revision": "93931252bc1b71d495e67390235940643d926958",
+  "n_prompts": 692,
+  "records": [
+    {
+      "id": "0000:e1.17(a)(a)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "704ecaa19eaee611e34ad7ce83013bff4403912480d0544054f9866643d07337"
+    },
+    {
+      "id": "0001:e2.21(a)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "66cdf0ea9936d29b7af8b1800cf0f009ceaec1eb1c85c956dae3af42d5c9c887"
+    },
+    {
+      "id": "0002:e3.19(a)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "0c9305d42a7b8d00afac5e0cf59033a199df70fe64a77d9445726cd9fb85126e"
+    },
+    {
+      "id": "0003:e3.1(a)(b)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "59e4f91ab552d309bce4bb8fe5c8acdf193c2465f8dec366ed608da8e82f42b2"
+    },
+    {
+      "id": "0004:e3.4(a)(a)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "48472a1a64595769bb30d2ba72e303c844e73b81a5693b9e1bb533eb9d11d959"
+    },
+    {
+      "id": "0005:e2.24(a)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "d2a9f77a2f7642aa46fdc1046b4881bfb60abadd894f10fa75a18d23953ce1ae"
+    },
+    {
+      "id": "0006:p2.3(a)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "0c3cfae41c7d0388bddc4a8a01de5a2f2621865f3330f4a57b9ad78d119cb9f2"
+    },
+    {
+      "id": "0007:e1.11(a)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "f7e60fd6ce6387ac40d5eea615f7fad36689c43345a8a0ddd90688e293df680c"
+    },
+    {
+      "id": "0008:e2.5(a)(b)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "35a6cf0c7538e0cf30178a01375f7f8edd8a3896f06bd664624e58e986d26eb1"
+    },
+    {
+      "id": "0009:e2.7(a)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "956def35d4079c302065a0e6baa5b97e9a2b60fe8373b4df6410031646f7b927"
+    },
+    {
+      "id": "0010:e2.31(a)(a)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "9a90586c902ab3992499cb36e83d90328fd0d611569bb420306453e1f0370d6c"
+    },
+    {
+      "id": "0011:p2.21",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "892dd8ece80dde39f9332c054c8e08b8fc260739c6eb46d31ceac5162f4e2eb6"
+    },
+    {
+      "id": "0012:e3.2(a)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "eae3de2c2672d9e739844893176fdf5e031badae17a7fd4a0f3b56a4e2eb8448"
+    },
+    {
+      "id": "0013:e2.9(a)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "6e4812933e57e35a8cd801fb8e83e61d9a8dad7a643a91853f193c68f8513599"
+    },
+    {
+      "id": "0014:e3.1(a)(a)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "c61ddd7088d2a820bf6b2a784ad494a30edf1807b8c2c53808fc4807f7069587"
+    },
+    {
+      "id": "0015:p2.3(c)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "03af742c517ea4bcaff1ba6ea0d6f41dd6de6c86768417f939286bc88cf957b7"
+    },
+    {
+      "id": "0016:p2.45(a)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "62c1b653389f4b70812a9a43cfc1ce9a87edd52333497342b5f7c38a225de1e6"
+    },
+    {
+      "id": "0017:e1.15(a)(b)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "5a392db6a64a82856f811e6426cfad89b4bb0366d8606a18601e844f7d6a9703"
+    },
+    {
+      "id": "0018:e1.9(a)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "c6c11c97c47e82f0e96612a8cb9989a81a790208ae5a8b5dec9836ece20313aa"
+    },
+    {
+      "id": "0019:p2.19",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "26a229f38317b66e5b1b33bae94080b29eaf18fcdffe77e1521f2f568998c1ef"
+    },
+    {
+      "id": "0020:p3.17(a)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "d01c10b77ff123c27ec04015384bd7b9e4b93b02f92226154b0730ae2ec9ba26"
+    },
+    {
+      "id": "0021:e3.7(a)(a)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "7b74da0f295a68522ff4f0b5fb4e19de97c427ebefc94c6f21606ef8ce6042ed"
+    },
+    {
+      "id": "0022:e2.23(a)(a)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "7f6abb7ded7102a06258e17fefc028b055443a1e028a9cb60342eb3dda917afd"
+    },
+    {
+      "id": "0023:p2.11(a)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "78f551d16217dc4f1eeb0fec2fc6ed27412d5bdaa6eaccc1221055beb0dbb40a"
+    },
+    {
+      "id": "0024:e1.19(a)(b)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "f5afd66fe4c7d0db7aeafa1978bde13a2a6f4b39eac4ad5f94198fee9f386e6a"
+    },
+    {
+      "id": "0025:e3.7(a)(b)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "d1c3e3eef2d53dca9e7329743559e59d5d760b71e8bf704980bd3db4084d5c38"
+    },
+    {
+      "id": "0026:p1.1",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "b72273de937fecbec2bd0d51a49a392e6dc8a0f3ea2c4fe87c700be0e14b910d"
+    },
+    {
+      "id": "0027:e1.15(a)(a)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "aeba754cd6e127d092fe74023e5f924377781cb4c08df60089acbd65f10eeb72"
+    },
+    {
+      "id": "0028:e3.16(a)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "241b1b486a3414510907c6ea33857c7a5a40082a33f1fb040f9cde9fc919ec63"
+    },
+    {
+      "id": "0029:e1.18(a)(c)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "13107d978398a62a3c458abd2c8f23ea48b843c1528149c50d9dda82a61e4cdb"
+    },
+    {
+      "id": "0030:e3.13(a)(c)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "90d597c2cd3127a507de96179fc1a72cb5059e2e2aaa6b1fc1714d96aeba4c62"
+    },
+    {
+      "id": "0031:p2.45(b)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "906261b66d7ab8364d7258dcee3d295abb101184b8d265f47e1a60a6b64d4102"
+    },
+    {
+      "id": "0032:e3.15(a)(b)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "1a28ffccac1f8da6561f762d2412fb71d63722ec89daa7f9f9c9d1448dfcc0fe"
+    },
+    {
+      "id": "0033:p1.23",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "95d5baa8dbc81cdd6d589974d948c6fa7eeeae059b78b5013473f9b212b9d5cd"
+    },
+    {
+      "id": "0034:e3.6(a)(b)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "d2fb8f9d9aaeed689bf1f2034341673f3206780af4ed16eda03e4c4540d1ce5e"
+    },
+    {
+      "id": "0035:e2.30(a)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "dd3a261ad5646d762174bade232010f2aa5d7e82eba7ce70e10a75b3cd7d3350"
+    },
+    {
+      "id": "0036:e2.32(a)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "1ab2ca853613a698dcfea0bdcc7c26f0a60055efee9ce909e9760a43bd964c02"
+    },
+    {
+      "id": "0037:p2.9(b)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "cf4339aedcf777f62e8af0a732f3224f39ba2e2dc2a5e23cc6b045ab711f710e"
+    },
+    {
+      "id": "0038:e1.3(a)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "901e83c66bf803bfbc72badf0199502183f0096e135e941e3548f3dd689f5a6d"
+    },
+    {
+      "id": "0039:e1.17(a)(b)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "e2c0be34afc14c16408c3dfc7e1c96c4c26544e0fded9bce7e726893135b180b"
+    },
+    {
+      "id": "0040:e1.20(a)(b)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "3ebe0bc9b52128bf246c38d4c434d7767184e6379ebdef88e8bd7fa681fe82c3"
+    },
+    {
+      "id": "0041:e3.4(a)(c)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "49f4965ad1f3e0a1e091e33a141926c65612cf22e7bcb1fc1d8b874e722a796e"
+    },
+    {
+      "id": "0042:e1.7(a)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "9f155b156cd0c2bf58704d6bf8e6ef2a275d761eb5adfef2028f732f54089a50"
+    },
+    {
+      "id": "0043:e3.12(a)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "ac5f3d621ed9d3b7a1acde272e5a874259502fd69378a60d2920736e05993da4"
+    },
+    {
+      "id": "0044:e3.6(a)(c)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "b7b1d16f9a9c50cde98c125cc92d5069c42d47e2e8d49bc8430982fbbfbe3cf5"
+    },
+    {
+      "id": "0045:e1.6(a)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "44b965771a8e8562e65d3c8ec38ac8df1d48a274f6aa3865dc9cc9efa901adde"
+    },
+    {
+      "id": "0046:p2.9(a)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "36f0136027ff3d6846cccee27346230b4364069f067be00284cea153e173bbf5"
+    },
+    {
+      "id": "0047:e3.15(a)(a)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "ccfc420502a1233da534288de3e6510f5e75737088f2151de2459ee4f41220b7"
+    },
+    {
+      "id": "0048:e1.16(a)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "db5e391c17b0989b361e77e9427ace846423ab4211af57e3c614c37a6d6e6511"
+    },
+    {
+      "id": "0049:p2.17(a)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "8ceab2393677e4f4253017503edc6767a61e20c815be40da2b9a26982547d4ab"
+    },
+    {
+      "id": "0050:e2.5(a)(a)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "4fce246bde76b46fa9b5b736530cb43975dbd334fdcbbe3a552e1309e349232e"
+    },
+    {
+      "id": "0051:p1.27(a)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "13ca6678cfb3667430ba91873aa3d1ddff4038023c04c856adc32e59b161689c"
+    },
+    {
+      "id": "0052:p1.11(a)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "e3c9578533458ceed1adfb37c8f2b3f672231c94e27c39c58691f8187fb0e651"
+    },
+    {
+      "id": "0053:e3.6(a)(a)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "08f9ef54e4790c895534cf439d975d5922496f1596ba95a80113d584dc941efd"
+    },
+    {
+      "id": "0054:e3.4(a)(b)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "e96aa5024add1c6c75a755cac5247bb37ca672a625527784de160099ba184501"
+    },
+    {
+      "id": "0055:p3.35",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "7e7f9c8ef9a377d5e423d797ee3a2c1d977da8178348335b6dcf57973feca492"
+    },
+    {
+      "id": "0056:e3.14(a)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "23b0080c8bcbfc63677cb8792fd889120f1fa6b47a495f40398f35fced6414cf"
+    },
+    {
+      "id": "0057:p2.17(b)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "f4db6f4621b25dca3ef1629d6168ea9d6117ed5c98f442cba5532187fdf39987"
+    },
+    {
+      "id": "0058:e3.6(a)(e)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "5baa9aa72384a10cd0c6976c6e1a8c60d12303635c74ba2110d951d93b697d7d"
+    },
+    {
+      "id": "0059:p1.11(c)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "302b48f508b7a0cb0147d162aecc9db96117da6d4ab5fbc1543ab4c4140edddd"
+    },
+    {
+      "id": "0060:e1.14(a)(a)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "e5c7acdf991a1955767c0cda6c12dabf43cbabd8f40c8448d46ea22421137ec6"
+    },
+    {
+      "id": "0061:e3.21(a)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "1a065ceafa41e239e13a98e5be695eb14b4fee9e0b966c8f15c6eb923406ee62"
+    },
+    {
+      "id": "0062:p1.11(b)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "cb16ed53b17f83cdc63237bf08c92087ea0b037f39d28f69bb2564940c23d25c"
+    },
+    {
+      "id": "0063:e3.18(a)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "41ae299711327656b764afe1038a93f41da385eff33dc3dbcb3355628150933d"
+    },
+    {
+      "id": "0064:e1.12(a)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "2af0a5ab4407e5dceb0a5e0660dc40cf57c85545ab2029cea4037ef4927b23c8"
+    },
+    {
+      "id": "0065:e1.22(a)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "86fe767f38635c1871bcb9297f759dc0aa8f68de987e1819615628cefb080075"
+    },
+    {
+      "id": "0066:p1.13(c)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "614f01fb41a6eab634afa131de1430ef208c35d65929a549c8a13fbaf47a24e7"
+    },
+    {
+      "id": "0067:e3.13(a)(a)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "d643920a20da968db948ee8f5f1ed38a54f409679c8bb1279e89fc804da938f9"
+    },
+    {
+      "id": "0068:e3.5(a)(a)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "8a6c7b2f49acfda8a25551248237af817ba52aa4c8318a6df62396f491d149ac"
+    },
+    {
+      "id": "0069:e1.2(a)(b)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "8c1845e4e486be445a413a8823f2e88c2ed11e2e9cc80fa5c93fffabec05fe74"
+    },
+    {
+      "id": "0070:e3.13(a)(b)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "08d39b26fc23dfe37e11e46b893f90c7514a312522e6a062286091f5846e5644"
+    },
+    {
+      "id": "0071:e3.22(a)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "e1be7bf941805b44550844792d2d4fb1186d5d1c46b6fc49c08ce9d2ebe632e5"
+    },
+    {
+      "id": "0072:e1.2(a)(a)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "de2c85a7ce70164c2e68b5f22de699b1a5a0564c928e6acf1a0cdd026fa44a75"
+    },
+    {
+      "id": "0073:e3.3(a)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "96471e20ad05c7d9b98fb47dedbd1383a5168dea0aa8b6d09c0a71f839078534"
+    },
+    {
+      "id": "0074:e3.4(a)(d)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "460b5b0d973a1bf610b81cfedc466482fa542f17e0ea18f8e1339d5e5dc77b00"
+    },
+    {
+      "id": "0075:e1.4(a)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "c32a27b981a6b172568b528015a44fdc383f868ea083cd4f138349cfb513ad7e"
+    },
+    {
+      "id": "0076:e2.2(a)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "86153e06a405f18280f237615c56c5ed392ff0f2dc625ed804c619c2586b9f87"
+    },
+    {
+      "id": "0077:e1.20(a)(a)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "da1158046ed51d23219cb511f6a3468ab0a0735bc30184208db4db289c93f82e"
+    },
+    {
+      "id": "0078:e3.6(a)(d)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "628a958837aca67eb6e40f24c61dffc3308795c11f6cbf74aea4614edd9a54cd"
+    },
+    {
+      "id": "0079:p3.17(b)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "875af3f566f5a9eef6f1ff8d9c02431aff143c864756d34d46c201d18a215358"
+    },
+    {
+      "id": "0080:e1.1(a)(a)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "4b7bb5970b70fb57d092b3967b1513d58c29af527a9eeeca14a79435a69c6be7"
+    },
+    {
+      "id": "0081:p1.27(b)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "659c088e1d17dafef1757bc708961396f207b8f2af6cd99afb74b8b1a8cac799"
+    },
+    {
+      "id": "0082:p1.5(b)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "f7506f04e2ba101c9057c10a5b608cb1bf1259acaa7e8d5d99f7034fdedb6fac"
+    },
+    {
+      "id": "0083:p2.11(b)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "b41de735a15044db4060f3c1ff00de71025271dfb49c39c29fa669250ccbc2f7"
+    },
+    {
+      "id": "0084:p1.5(a)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "a8ae0f7b7c1fe65cf6edc3e3504e06feeb41d32714456bbc987f7f64836ae178"
+    },
+    {
+      "id": "0085:e2.12(a)(b)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "dd16baf2a99e9fbc83b2dfac62a6c528ffd063798064a39804eee1a6e763384e"
+    },
+    {
+      "id": "0086:e1.14(a)(b)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "4408854b5d36a926491cbacc5d9e03f7eb408645674f780a878a95de33aa45d7"
+    },
+    {
+      "id": "0087:e1.5(a)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "78ee91f72267ae47e60607b8b36e9bf6670986f3e4a31b05ed22f1691c47c564"
+    },
+    {
+      "id": "0088:e3.17(a)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "98ceed48502aaa992213dfdd42d4017f448c17e31070ead8b1d9d8dc268db4e4"
+    },
+    {
+      "id": "0089:p3.37",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "74e1fa96b3c50f163965b6240169740b292786ebcd518685e685fe2bc7343ed6"
+    },
+    {
+      "id": "0090:p1.31",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "8847cca9e1eb6ca135ba861ea8b74f992909a7bc32d2c0b89654630ae9dde2a2"
+    },
+    {
+      "id": "0091:e3.5(a)(b)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "dba17ad769d6fbf1017fbaed19936ad05882a22e4c3b6d8cf69ca9ebe0f8e733"
+    },
+    {
+      "id": "0092:p2.3(b)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "ea0f1e9b3f88092813c8a95cb3c5771a92ba967aeaaee3bc50e2a8879e881e82"
+    },
+    {
+      "id": "0093:e2.18(a)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "ff99c39a514000d1263377a0ad54d7a111c3bb784b4570e9601f60c2af932c5c"
+    },
+    {
+      "id": "0094:e2.22(a)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "7a2a840f1547bebfc631b9ac0551b9b53c09dd5d7840b20fb9396f2fd50c9de3"
+    },
+    {
+      "id": "0095:e2.10(a)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "f2210aad4a9b5a4c8495186b0f4481a8933fca824da85e1cf28d5dad358fefc0"
+    },
+    {
+      "id": "0096:e2.1(a)(a)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "c32f1434ce162c301f45fcdd556fb7532cccdfe652c11839206a3165e1436174"
+    },
+    {
+      "id": "0097:e1.1(a)(b)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "facc2d92cf3cbef32f0acf256d7ae77e6615b4d28c1847eec1835f96ea3c899c"
+    },
+    {
+      "id": "0098:p1.5(c)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "8bf34c8719a3f5b0c9e8bca06ee85e8516bb34299e29f5976b07d44e9228e4f2"
+    },
+    {
+      "id": "0099:e2.1(a)(b)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "29483751d8ce74a8216e453a836ae994b830ec747584419f67d94b20401d0e17"
+    },
+    {
+      "id": "0100:e2.20(a)(b)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "5f8eae2fa769c468fb0ef2d52e66386075471d469a8b25058b05071f68f1581b"
+    },
+    {
+      "id": "0101:e2.11(a)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "a611a32630441f960e1ef1e6ef428379e6e717163d1256feb874622a184d7d40"
+    },
+    {
+      "id": "0102:e2.12(a)(a)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "b8a59fbb847fbbcd1f45ea9b94696d2b7ca36acf18472640cb9a2edf9783d8fd"
+    },
+    {
+      "id": "0103:e3.20(a)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "93923062db708a158b8d30561ec7fc5594c809405cc3a36a1327b2142e2b9269"
+    },
+    {
+      "id": "0104:e2.23(a)(b)",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "d0db639c8d1c08e1930167e735204c9ca2de126a20cd6c6b7b8582cd75b6e437"
+    },
+    {
+      "id": "0105:2.2",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "248496725ce1084d5dad4b16ca8aaba1b4db80b743d56b5e78bd42798f5f8c36"
+    },
+    {
+      "id": "0106:1.4",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "5bd01840140a46d6278b7d286eb06cb0dfb6e88386b009467fe2cdc453d3740e"
+    },
+    {
+      "id": "0107:20.3",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "7bbd42b721eaccd21285b83126584869d598b79e34982fbbcbed2b605ff17452"
+    },
+    {
+      "id": "0108:5.2",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "850aaeebd9e790422f88c518c780f755523ee50eafebc0d750a34bf7731e53ee"
+    },
+    {
+      "id": "0109:20.1",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "761fef3b5d16bde674e7bab8629f66771bdb37472cbd5374271ee72581f08a51"
+    },
+    {
+      "id": "0110:20.2",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "e6e16595dded82af9ed54801bea30f6b6a0792581f246c013e1264cd0185b93a"
+    },
+    {
+      "id": "0111:8.2",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "a339f9568f92454103507c18c90c591c99adaec30cf5dc06e3adf5e054904070"
+    },
+    {
+      "id": "0112:19.4",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "a8885277a27b79d5dcf13513121361fd6c49a660f6d2942b5608074d74f30811"
+    },
+    {
+      "id": "0113:19.1",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "d3a4f33f533d90f8cd3de6bf691495d1c64b06b31b65cd0db833f1935bcb4523"
+    },
+    {
+      "id": "0114:12.1",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "7cfa81db0a64482601e56e46ce448263c7489919dfab7b55e7f8f5964e7393d0"
+    },
+    {
+      "id": "0115:6.3",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "e7ad8c7c43051d7fe42049ad0c152ae4a37192a97c31d59e6f9b3bc4b10fc0b2"
+    },
+    {
+      "id": "0116:5.4",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "934401039a09fb5f4dffa1f95b8855cd5a444d6876205e86559be618985ee5b4"
+    },
+    {
+      "id": "0117:7.2",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "2e0507bde18bef2552b5cd480e2dd33beee31d83e025ff625e5d8592cca1540c"
+    },
+    {
+      "id": "0118:2.6",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "9d7a7de094a4822559dc223550674c06fd2dc70939c128222f0f6954a134e7fa"
+    },
+    {
+      "id": "0119:6.5",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "baeb06d79466219cfd67e6cddc08ae372f0dd7c842b5b2756d2c227ce5e105df"
+    },
+    {
+      "id": "0120:1.2",
+      "group": "atkins",
+      "scorer": "scibench",
+      "prompt_sha256": "50380d63d2374f4b027d14a400d848c7e38676e0359b0c08d210586477641bc8"
+    },
+    {
+      "id": "0121:16.7.43",
+      "group": "calculus",
+      "scorer": "scibench",
+      "prompt_sha256": "5c27d4f1c2a2c7d40c255b42a49923b3068bba5a870d02397a15d7bda7608c45"
+    },
+    {
+      "id": "0122:6.4.9(b)",
+      "group": "calculus",
+      "scorer": "scibench",
+      "prompt_sha256": "7c5e9cf0c57a15a7209cd988e9329937217c63fe12ee057c415c065f43fa6660"
+    },
+    {
+      "id": "0123:12.3.49",
+      "group": "calculus",
+      "scorer": "scibench",
+      "prompt_sha256": "9dd5e2b1cbb844c655cc04f4446dfb452c07477b0684aed15fd0577d5cf90ed5"
+    },
+    {
+      "id": "0124:13.4.25",
+      "group": "calculus",
+      "scorer": "scibench",
+      "prompt_sha256": "59c1b1196973b3cb21d4a9d37afc6c431f0fcd928ba8184ec1d5b62bb8e3cda3"
+    },
+    {
+      "id": "0125:6.4.17",
+      "group": "calculus",
+      "scorer": "scibench",
+      "prompt_sha256": "4b087a419557ca6fb52aeaeecb0b75eabea7e55635a8d45df2897132b658d099"
+    },
+    {
+      "id": "0126:6.2.55",
+      "group": "calculus",
+      "scorer": "scibench",
+      "prompt_sha256": "2356b8b3894493bb9e98c0c081afb4fec982597930b5f1c0f68c219e1d491303"
+    },
+    {
+      "id": "0127:15.4.35",
+      "group": "calculus",
+      "scorer": "scibench",
+      "prompt_sha256": "36d61d3951da426c0244c3c229293477db6b27d9b8d3109a7e9b7d5aabf45778"
+    },
+    {
+      "id": "0128:10.6.27",
+      "group": "calculus",
+      "scorer": "scibench",
+      "prompt_sha256": "8bc33014cc84d04bf26076fbeeebaa83f9cfa89bb798ea0e2fcea2e4b2a48a4b"
+    },
+    {
+      "id": "0129:2.1.5(a)",
+      "group": "calculus",
+      "scorer": "scibench",
+      "prompt_sha256": "59913b94b951f85b0d33f3d32d123e06a3b2be5f9a2b3101ba6844023bd4de87"
+    },
+    {
+      "id": "0130:6.2.43",
+      "group": "calculus",
+      "scorer": "scibench",
+      "prompt_sha256": "39c83f9a6293774dad263ebcd569e50d8f0643f7e819be06c1f5bfebc566599d"
+    },
+    {
+      "id": "0131:8.1.39",
+      "group": "calculus",
+      "scorer": "scibench",
+      "prompt_sha256": "67ce7da1f08c2266fcce24052cea39d463b050c77adb2c7af10b23ad8663ca84"
+    },
+    {
+      "id": "0132:8.4.17",
+      "group": "calculus",
+      "scorer": "scibench",
+      "prompt_sha256": "e9445df4acc549aa53c589f65bc87b2a09cd3b172d36714399443246c7508de6"
+    },
+    {
+      "id": "0133:9.RP.11(a)",
+      "group": "calculus",
+      "scorer": "scibench",
+      "prompt_sha256": "cd385724c221a69828d3d9ad81fc8058e1ed5f34932472c0c9cdb057251e07d3"
+    },
+    {
+      "id": "0134:12.2.39",
+      "group": "calculus",
+      "scorer": "scibench",
+      "prompt_sha256": "79754b3e973ee02428ead01e15fbac1dbfe7094d9ecb0d64b779ae1fe2b85cf0"
+    },
+    {
+      "id": "0135:7.R.73",
+      "group": "calculus",
+      "scorer": "scibench",
+      "prompt_sha256": "11d831ff9674539f0b5cfa86ac3fe70523734f838ddd8c4ad35d89ca9d3fb69b"
+    },
+    {
+      "id": "0136:12.3.51",
+      "group": "calculus",
+      "scorer": "scibench",
+      "prompt_sha256": "72d1d36be55fea864058b6144d78f4a7cdbc4f147440eef998c655b063e7132a"
+    },
+    {
+      "id": "0137:14.4.39",
+      "group": "calculus",
+      "scorer": "scibench",
+      "prompt_sha256": "7fc4660886eaf3374246a00e0b74f5a4c0ce42a8831b1d09f77408195172faf6"
+    },
+    {
+      "id": "0138:14.4.33",
+      "group": "calculus",
+      "scorer": "scibench",
+      "prompt_sha256": "a64a7426afa7a100d78168b03137a3970c3dd0abed494f23211ca43249ef79e1"
+    },
+    {
+      "id": "0139:10.6.29",
+      "group": "calculus",
+      "scorer": "scibench",
+      "prompt_sha256": "4b86bcce7a6ffab0e0b21836e6dbfc7a329964bd71bfe2af3c211fd8c1ac14b5"
+    },
+    {
+      "id": "0140:14.4.35",
+      "group": "calculus",
+      "scorer": "scibench",
+      "prompt_sha256": "b212578f447c73ad2cbfe0c4348e5aa235867d1a984908dab90d93d178fbc0a7"
+    },
+    {
+      "id": "0141:6.4.15",
+      "group": "calculus",
+      "scorer": "scibench",
+      "prompt_sha256": "f0361c7d2201847ecc862a500d71c899b9a9ee1574173cfdbe1cc7bfad3272cc"
+    },
+    {
+      "id": "0142:11.2.69(a)",
+      "group": "calculus",
+      "scorer": "scibench",
+      "prompt_sha256": "504e3a932f891c0df6ce7d4e65bf5a35083943a9758477e17647220de005a7af"
+    },
+    {
+      "id": "0143:6.4.1(b)",
+      "group": "calculus",
+      "scorer": "scibench",
+      "prompt_sha256": "48e28cf6521ffc486f895af2949eb88266f97723c6790dbe6b0d2cab4eeadb03"
+    },
+    {
+      "id": "0144:D.89",
+      "group": "calculus",
+      "scorer": "scibench",
+      "prompt_sha256": "b54e10cabbf2c0c08ec3edbe8e9547848a718bcd64b72fbc7446aa33efacf4f0"
+    },
+    {
+      "id": "0145:16.R.33",
+      "group": "calculus",
+      "scorer": "scibench",
+      "prompt_sha256": "8e7a5372e8bf8d119631ecfc4e484b897170046e12b0c3aa67a7ebe54043b65c"
+    },
+    {
+      "id": "0146:8.1.37",
+      "group": "calculus",
+      "scorer": "scibench",
+      "prompt_sha256": "ebfffff073edb289646e6a5645409a8ce29e5fc8a32c57ee494bb6c2502cfc89"
+    },
+    {
+      "id": "0147:7.7.43",
+      "group": "calculus",
+      "scorer": "scibench",
+      "prompt_sha256": "10bbbb43edf5ba73f54f1a8ad6a2ca011401b9d29d0e3b206f2b5c03d4933594"
+    },
+    {
+      "id": "0148:14.4.41",
+      "group": "calculus",
+      "scorer": "scibench",
+      "prompt_sha256": "0e549ac5d9eb09e335831c3081a85ce516964ac3f0d410aaed35503d53bc0e95"
+    },
+    {
+      "id": "0149:16.7.47",
+      "group": "calculus",
+      "scorer": "scibench",
+      "prompt_sha256": "8e6018ca839f92f6c6c55fa586053ef10bf065b5570fdf86a76d31307065584a"
+    },
+    {
+      "id": "0150:2.7.13",
+      "group": "calculus",
+      "scorer": "scibench",
+      "prompt_sha256": "33dda2d08e80803e7060dbc4b7f4a86c186334e49efa487b4b072a9dec99d5df"
+    },
+    {
+      "id": "0151:12.2.35",
+      "group": "calculus",
+      "scorer": "scibench",
+      "prompt_sha256": "bd86c354a403a687779fc6d2b87ec3dd3140464d83a8789acccb7165197c5d45"
+    },
+    {
+      "id": "0152:6.4.1(a)",
+      "group": "calculus",
+      "scorer": "scibench",
+      "prompt_sha256": "7e175ad060f540d4afbde4a989a212f8f7a6cad83af34a8967cf46dabba800b2"
+    },
+    {
+      "id": "0153:13.4.31",
+      "group": "calculus",
+      "scorer": "scibench",
+      "prompt_sha256": "a4c593139ae9c9bad022480f80d193d83fa946fee680e4b51bf16577a02c7e25"
+    },
+    {
+      "id": "0154:8.R.17",
+      "group": "calculus",
+      "scorer": "scibench",
+      "prompt_sha256": "feeffd1b79041a838cca65b0a9910ef147fb4dcfe54bcf7964caf0ed5b5fd570"
+    },
+    {
+      "id": "0155:6.5.19",
+      "group": "calculus",
+      "scorer": "scibench",
+      "prompt_sha256": "85109c53cf1337894b78c89a916468380d390ef64d0f2d58bb639d6680efb526"
+    },
+    {
+      "id": "0156:6.4.3",
+      "group": "calculus",
+      "scorer": "scibench",
+      "prompt_sha256": "11b1125b318a3b3a3f110e4e4d224f06c414cd11f19ddbcd76df2c1be421cc5c"
+    },
+    {
+      "id": "0157:9.R.19",
+      "group": "calculus",
+      "scorer": "scibench",
+      "prompt_sha256": "496e6fb304e45597abfd3650b7b799f9ffa66b837e2faac9f48aa8d09c03af49"
+    },
+    {
+      "id": "0158:6.2.53",
+      "group": "calculus",
+      "scorer": "scibench",
+      "prompt_sha256": "c9786b42a8eaac9872905eedbf3f676343495d86290028678ee6e9f982c8ddbf"
+    },
+    {
+      "id": "0159:6.R.23",
+      "group": "calculus",
+      "scorer": "scibench",
+      "prompt_sha256": "22683bc91c8d6361025b0e6e346c0d5fc52cf12b9a5e34b710b9f9826d9c80cb"
+    },
+    {
+      "id": "0160:13.4.23(c)",
+      "group": "calculus",
+      "scorer": "scibench",
+      "prompt_sha256": "0ccf1e2978472c3fbbb08232006d895a33e70dd41396a6fba5d4f4bffd3c3c33"
+    },
+    {
+      "id": "0161:6.R.27",
+      "group": "calculus",
+      "scorer": "scibench",
+      "prompt_sha256": "288e6146954e0d07b9c46d47efa57663af0d60ea033f65534194a19aab40c95d"
+    },
+    {
+      "id": "0162:8.4.15",
+      "group": "calculus",
+      "scorer": "scibench",
+      "prompt_sha256": "0252067dd649b17042a40e2a4a58aecce9c4b2f18ffdd2cc26002f3771964290"
+    },
+    {
+      "id": "0163:7.7.2",
+      "group": "calculus",
+      "scorer": "scibench",
+      "prompt_sha256": "ddb32821f17b8f3950aee8d16b086585eb2f2d96af4f0807a59020a15463cd78"
+    },
+    {
+      "id": "0164:10.4.4",
+      "group": "calculus",
+      "scorer": "scibench",
+      "prompt_sha256": "c00c1c89b9d54f210166f0423c9983271bd0891a70118d11282317987389094a"
+    },
+    {
+      "id": "0165:15.1.1",
+      "group": "calculus",
+      "scorer": "scibench",
+      "prompt_sha256": "c04874a30fd6637e12c4045a1c84303241a4d25029739c53e6c7c9836de76e6e"
+    },
+    {
+      "id": "0166:6.5.1",
+      "group": "calculus",
+      "scorer": "scibench",
+      "prompt_sha256": "5c34c9c965d12e2daf0a4fd33eda99c39bdebc151932b729e93e1efc8fd31e89"
+    },
+    {
+      "id": "0167:6.1.2",
+      "group": "calculus",
+      "scorer": "scibench",
+      "prompt_sha256": "220e42cfbb1a65d7b73e7ac49adb5c84b37e85ee15f8ef88531bfec6a476397f"
+    },
+    {
+      "id": "0168:6.2.4",
+      "group": "calculus",
+      "scorer": "scibench",
+      "prompt_sha256": "2b2846e8fb648c5bb95c614ada6e68e53da55ab43ecfd331b23b3a5d46629dd4"
+    },
+    {
+      "id": "0169:7.7.4",
+      "group": "calculus",
+      "scorer": "scibench",
+      "prompt_sha256": "7197c999eccaa6faedf9d98ddaa957e93ef1845ef4cbacec69194915a4c54ca2"
+    },
+    {
+      "id": "0170:15.1.3",
+      "group": "calculus",
+      "scorer": "scibench",
+      "prompt_sha256": "75d37495c2cdfeb93a1d74c39d3454cfb8508237a4ddb84a06381493b3154514"
+    },
+    {
+      "id": "0171:14.4.5",
+      "group": "calculus",
+      "scorer": "scibench",
+      "prompt_sha256": "ce99b04407c9473473c0b540d00cee8231382b2a6891880bafd1601fe595bd7f"
+    },
+    {
+      "id": "0172:6.4.3",
+      "group": "calculus",
+      "scorer": "scibench",
+      "prompt_sha256": "6f4c65bd3d86c782dd81591f1c4b59c8dd68eddbd1f9c1e861c3c2c2c4a8032f"
+    },
+    {
+      "id": "0173:1-38",
+      "group": "chemmc",
+      "scorer": "scibench",
+      "prompt_sha256": "645be10670942560c4371d33fa202b8ec5e2383de696b6330487ee402bac52a8"
+    },
+    {
+      "id": "0174:1-18",
+      "group": "chemmc",
+      "scorer": "scibench",
+      "prompt_sha256": "5cf5e2e74c02254e26e722dcf9693fdad6b89aa30fda2aafdec7b970e1a56ad7"
+    },
+    {
+      "id": "0175:D-7",
+      "group": "chemmc",
+      "scorer": "scibench",
+      "prompt_sha256": "b6e2466063e8dbf5a5b4edd033e5e804112c835aac325c7f047806cab8b9c523"
+    },
+    {
+      "id": "0176:1-49",
+      "group": "chemmc",
+      "scorer": "scibench",
+      "prompt_sha256": "248cdabf1f08b4ffbb5bed0be5090f60763631fb680a7f8cdc37a865d8ed47b9"
+    },
+    {
+      "id": "0177:1-17",
+      "group": "chemmc",
+      "scorer": "scibench",
+      "prompt_sha256": "399a07b0fe01135308de4fc5f089dbf0fe93b147761e4ce62e5570a356582a9f"
+    },
+    {
+      "id": "0178:D-6",
+      "group": "chemmc",
+      "scorer": "scibench",
+      "prompt_sha256": "3f60f3832e8fb7abc0354cb87235528b4a1ad1d649393bcbca2197c12defa5a8"
+    },
+    {
+      "id": "0179:1-40",
+      "group": "chemmc",
+      "scorer": "scibench",
+      "prompt_sha256": "e001ed711ec0aca356a066c9b8cd368c39bfa7dc1e70e29b4a2be8c11d42dda3"
+    },
+    {
+      "id": "0180:5-9",
+      "group": "chemmc",
+      "scorer": "scibench",
+      "prompt_sha256": "44ec728432fc1d574521388b6792a51556ed63b5835cdac8c967d32d8bb7db66"
+    },
+    {
+      "id": "0181:1-25",
+      "group": "chemmc",
+      "scorer": "scibench",
+      "prompt_sha256": "794e1c96040af1652cb789c769f499a5ad604cb2b32ac86eda82d42407610b98"
+    },
+    {
+      "id": "0182:1-15",
+      "group": "chemmc",
+      "scorer": "scibench",
+      "prompt_sha256": "ec145d8059da5ed895479f6c924d0cf783ccc31145bc4ef91710998281f68eb7"
+    },
+    {
+      "id": "0183:1-47",
+      "group": "chemmc",
+      "scorer": "scibench",
+      "prompt_sha256": "2c5a009f7599b1b4915d77baa7fa0790f10abefa58450267fcec7202d16b61e2"
+    },
+    {
+      "id": "0184:1-34",
+      "group": "chemmc",
+      "scorer": "scibench",
+      "prompt_sha256": "173bcaa5c75bec7ac6dd9807c467af8341067571478317ee0431d60278b11fc3"
+    },
+    {
+      "id": "0185:1-51",
+      "group": "chemmc",
+      "scorer": "scibench",
+      "prompt_sha256": "2c3d4fdad22fe54c732d1a50372d4f4f0f73c4219b5bef0a1cf883d0547ad6f0"
+    },
+    {
+      "id": "0186:1-28",
+      "group": "chemmc",
+      "scorer": "scibench",
+      "prompt_sha256": "6ecd8c2b86bb06441ea33b83e6b5d8f9f5f19831f5dcaf905691ba6ca316f498"
+    },
+    {
+      "id": "0187:1-50",
+      "group": "chemmc",
+      "scorer": "scibench",
+      "prompt_sha256": "b429f9e6fc900b84ad242423bfa3f43158beeed9982080abd98b2bc57d47a5c1"
+    },
+    {
+      "id": "0188:1-42",
+      "group": "chemmc",
+      "scorer": "scibench",
+      "prompt_sha256": "13383db358d07d74aadafaaf0b3be096cfe80fc220859c841ee55cff9c4bda16"
+    },
+    {
+      "id": "0189:1-8",
+      "group": "chemmc",
+      "scorer": "scibench",
+      "prompt_sha256": "350e01155ecfc2940a923fc98152ec98e2c3dd0278a97d92b0a74ef2447f4d97"
+    },
+    {
+      "id": "0190:D-21",
+      "group": "chemmc",
+      "scorer": "scibench",
+      "prompt_sha256": "12a885794cea3b99add4a16f4517eafd48aa3ea6f9afea0b3cab3cda44769132"
+    },
+    {
+      "id": "0191:D-8",
+      "group": "chemmc",
+      "scorer": "scibench",
+      "prompt_sha256": "d5c95f9d55059817d7a14265e179300686ad28b6d9c6af1bc0fde1d6320e134d"
+    },
+    {
+      "id": "0192:D-4",
+      "group": "chemmc",
+      "scorer": "scibench",
+      "prompt_sha256": "5685f8067d2db32aa70d663b74d5eec8dc7441e3c7b148fce824f6e686f3d245"
+    },
+    {
+      "id": "0193:1-30",
+      "group": "chemmc",
+      "scorer": "scibench",
+      "prompt_sha256": "a97b2efd6e21f6ba7430004d7b56563971502bdc9a566af03cbb83085e827054"
+    },
+    {
+      "id": "0194:1-45",
+      "group": "chemmc",
+      "scorer": "scibench",
+      "prompt_sha256": "d1bff81899d03b22b928ecade0800db26dbaef768b91659645b242fec6f9c5fa"
+    },
+    {
+      "id": "0195:1-41",
+      "group": "chemmc",
+      "scorer": "scibench",
+      "prompt_sha256": "62c4ebd64e7ae574110515751c5433fbebd36661a1cdd69a703e81c0c9174c9f"
+    },
+    {
+      "id": "0196:1-13",
+      "group": "chemmc",
+      "scorer": "scibench",
+      "prompt_sha256": "94234a3c6748db63a68f1d4c5d15e851a0f0bea15efb0dd02a0cebfc7d8fc97e"
+    },
+    {
+      "id": "0197:5-14",
+      "group": "chemmc",
+      "scorer": "scibench",
+      "prompt_sha256": "4e919974bdff3d0b8ee5a64a85e999bff05fa0f9e8a68c8c93399333e35f26a3"
+    },
+    {
+      "id": "0198:1-11",
+      "group": "chemmc",
+      "scorer": "scibench",
+      "prompt_sha256": "5106cba74a5b89e1d372eefa196fe9bc4a94c7cd30782c14b22e95dae05a6790"
+    },
+    {
+      "id": "0199:1-37",
+      "group": "chemmc",
+      "scorer": "scibench",
+      "prompt_sha256": "12b83f017812355a591955ae2bd220a559c85090a0460690fd78cd4c69a9ec00"
+    },
+    {
+      "id": "0200:5-10",
+      "group": "chemmc",
+      "scorer": "scibench",
+      "prompt_sha256": "a64cd47778e470ac6288abe9511373494d54aa4a82b684a07c6bf56e668401b5"
+    },
+    {
+      "id": "0201:1-44",
+      "group": "chemmc",
+      "scorer": "scibench",
+      "prompt_sha256": "b1563564c6f485b3ea81050dddfa1baaa77a6ab4b57356d0d4c23a210b87ae4c"
+    },
+    {
+      "id": "0202:1-46",
+      "group": "chemmc",
+      "scorer": "scibench",
+      "prompt_sha256": "2a607471a06e3621a4151115ac9f2bc4722aafcd9b620919443b48d79df5759f"
+    },
+    {
+      "id": "0203:1-14",
+      "group": "chemmc",
+      "scorer": "scibench",
+      "prompt_sha256": "6558b62f396ca289882a3c050a8c6993e98f8d662f059af5e762313b90b706f8"
+    },
+    {
+      "id": "0204:1-16",
+      "group": "chemmc",
+      "scorer": "scibench",
+      "prompt_sha256": "157ebbaa1e569bcf0f4ab9a3abc446a8744c2488451d22b22dea9ee64b7b7542"
+    },
+    {
+      "id": "0205:1-7",
+      "group": "chemmc",
+      "scorer": "scibench",
+      "prompt_sha256": "514c47e161ac876d347104483b5b4d72e16fc57c2a60d264752451c68764d0ed"
+    },
+    {
+      "id": "0206:1-26",
+      "group": "chemmc",
+      "scorer": "scibench",
+      "prompt_sha256": "a61a5c8e68ee1a7d21fc713844c55ed38446646f7597766b38332a006003c07a"
+    },
+    {
+      "id": "0207:5-12",
+      "group": "chemmc",
+      "scorer": "scibench",
+      "prompt_sha256": "bcbd7b95b5fedc89ddbca613300f6cc0fcf4c16ad3702cc9f727c6f0af2efcae"
+    },
+    {
+      "id": "0208:5-13",
+      "group": "chemmc",
+      "scorer": "scibench",
+      "prompt_sha256": "48dfbb2bccb715f9e9cfdbee5ca8168d03b90315ca292f2fc66cd9d1d545a5aa"
+    },
+    {
+      "id": "0209:D-1",
+      "group": "chemmc",
+      "scorer": "scibench",
+      "prompt_sha256": "ce08a37dcc1957ac1b88ea5580650dcdcf63dc29ab07585448209f992aa65472"
+    },
+    {
+      "id": "0210:1-39",
+      "group": "chemmc",
+      "scorer": "scibench",
+      "prompt_sha256": "af2b0f3d4c2a370f8fce5a138bbee39e3415c36c47e462768cb817891f58b4da"
+    },
+    {
+      "id": "0211:1.1_3",
+      "group": "chemmc",
+      "scorer": "scibench",
+      "prompt_sha256": "f529dd59e62b9ec9e1ef86698447d88664374e449c992458ba9aed5945bfab2b"
+    },
+    {
+      "id": "0212:1.1_11",
+      "group": "chemmc",
+      "scorer": "scibench",
+      "prompt_sha256": "2e0ad2bad5f0409737b77e9eedd9f819d2c0f8c34f1d5c0dbe666d2f3c141a2e"
+    },
+    {
+      "id": "0213:E.E_4",
+      "group": "chemmc",
+      "scorer": "scibench",
+      "prompt_sha256": "203b54065ebefceb51b63fb8c8d44edbab0ae524aec2911bd2b9777b0736d3f4"
+    },
+    {
+      "id": "0214:9.9_4",
+      "group": "chemmc",
+      "scorer": "scibench",
+      "prompt_sha256": "176fdc34ac1cc6aadb0c4945c23e2d88faaba260fd296cd8e086b78f415d160a"
+    },
+    {
+      "id": "0215:11.11_11",
+      "group": "chemmc",
+      "scorer": "scibench",
+      "prompt_sha256": "793fa39e49dd5d4e19750a5c712f5e71df395e0bfc979800580323aa58b29b83"
+    },
+    {
+      "id": "0216:5.5_12",
+      "group": "chemmc",
+      "scorer": "scibench",
+      "prompt_sha256": "330ff5aa5b99e30ff892c0648850aeafe5bf60f1e1366a1b6a400faddd1b06c5"
+    },
+    {
+      "id": "0217:6.6_2",
+      "group": "chemmc",
+      "scorer": "scibench",
+      "prompt_sha256": "e032d9b6069f91fe3d0b100e6e377e545937041929a30580950848f753afb942"
+    },
+    {
+      "id": "0218:9.9_1",
+      "group": "chemmc",
+      "scorer": "scibench",
+      "prompt_sha256": "77e6433d7d23da6e8aecb7b6894981718ed63ccdc580105d754027143d2a2b52"
+    },
+    {
+      "id": "0219:3.3_6",
+      "group": "chemmc",
+      "scorer": "scibench",
+      "prompt_sha256": "844aaca6f038be0a8d82233875be81232f6be2f6dab24a808e3f3cd42861c63c"
+    },
+    {
+      "id": "0220:Problem 3.40",
+      "group": "class",
+      "scorer": "scibench",
+      "prompt_sha256": "bfbcd16dd0423f3aaa31dcd44054ddd2177cd25c5dcfbc4ec63b00f52ce1061f"
+    },
+    {
+      "id": "0221:Problem 6.14",
+      "group": "class",
+      "scorer": "scibench",
+      "prompt_sha256": "610cb7cdec31c450a681db3cc4d1b004c18e8bc0862aebbe4265f90c30c1cf03"
+    },
+    {
+      "id": "0222:Problem 2.6",
+      "group": "class",
+      "scorer": "scibench",
+      "prompt_sha256": "c237f8ab59684b53d9b13aa212610f1cfd8c9c01f8331d37847771085bb56a97"
+    },
+    {
+      "id": "0223:Problem 3.44",
+      "group": "class",
+      "scorer": "scibench",
+      "prompt_sha256": "a2d804020a9f1726010f383f84ff1e21e7c19a2e69deea31d69944b48caa7594"
+    },
+    {
+      "id": "0224:Problem 8.28",
+      "group": "class",
+      "scorer": "scibench",
+      "prompt_sha256": "086ff0e57dbf612316d1d1d16076d4e1968ec4dcb512e22fa3856296d1fcdd36"
+    },
+    {
+      "id": "0225:Problem 9.60",
+      "group": "class",
+      "scorer": "scibench",
+      "prompt_sha256": "3c53550932098cc18885f3d7bdc8227958534f14d27aa6961dc85fa5ae3a4b56"
+    },
+    {
+      "id": "0226:Problem 8.42",
+      "group": "class",
+      "scorer": "scibench",
+      "prompt_sha256": "7ec550b4eff29783b9d900a2659bc3a1a02ae2ab6eb048ff0a7028778c97b4f9"
+    },
+    {
+      "id": "0227:Problem 2.4",
+      "group": "class",
+      "scorer": "scibench",
+      "prompt_sha256": "d0fd5f843732ee42de54b44c51c32c8e2b1893a958207e0cc0c175ca7cfc5d38"
+    },
+    {
+      "id": "0228:Problem 9.22",
+      "group": "class",
+      "scorer": "scibench",
+      "prompt_sha256": "ce6b8a353271007c3c0ad6137cebf3f3200a14be00e3fe84ffc9a43de7922877"
+    },
+    {
+      "id": "0229:Problem 2.30",
+      "group": "class",
+      "scorer": "scibench",
+      "prompt_sha256": "4455d106584bd947d0f495c00a4bc6d8b4366162619a7c7cc1861ced1fc1cb95"
+    },
+    {
+      "id": "0230:Problem 9.42",
+      "group": "class",
+      "scorer": "scibench",
+      "prompt_sha256": "ba94e95a1e318e333c49eebca52e04c21e3d4589e181092e8472162ce030dd0f"
+    },
+    {
+      "id": "0231:Problem 2.18",
+      "group": "class",
+      "scorer": "scibench",
+      "prompt_sha256": "1b167099e9640fe58bb6a61379f82c94981d332445e265f07bb8bd74486425ab"
+    },
+    {
+      "id": "0232:Problem 2.26",
+      "group": "class",
+      "scorer": "scibench",
+      "prompt_sha256": "9a33337450480a8c5af1d58202964b428124e8528e0069fb59d54d501122ca88"
+    },
+    {
+      "id": "0233:Problem 8.24",
+      "group": "class",
+      "scorer": "scibench",
+      "prompt_sha256": "54abc5a2327c51e8c446f8fe3940271568a43337697ed86b891ae37f08bb72aa"
+    },
+    {
+      "id": "0234:Problem 3.6",
+      "group": "class",
+      "scorer": "scibench",
+      "prompt_sha256": "42fcdfe02a9a85422927e36268c021e67ed6337d78edfc4bb007988e23a08e48"
+    },
+    {
+      "id": "0235:Problem 8.38",
+      "group": "class",
+      "scorer": "scibench",
+      "prompt_sha256": "f0fb6234b0500c3b413da2546ecd382aad9c9bf46893c5d7076e89871d9bdae7"
+    },
+    {
+      "id": "0236:Problem 2.54",
+      "group": "class",
+      "scorer": "scibench",
+      "prompt_sha256": "cc39bc06037376ee17df86d2502a0b66c4da99aa065b5af6ca75fca55b5e1855"
+    },
+    {
+      "id": "0237:Problem 1.40",
+      "group": "class",
+      "scorer": "scibench",
+      "prompt_sha256": "423cbd8605b7eb5030f902bde7307689c92a20cb35e4978b8bb961ff49b68d9a"
+    },
+    {
+      "id": "0238:Problem 10.22",
+      "group": "class",
+      "scorer": "scibench",
+      "prompt_sha256": "4474c8dab87c7ad92fa4f7f8136fda1b6f22bfc9bcae40751406b09803770610"
+    },
+    {
+      "id": "0239:Problem 3.2",
+      "group": "class",
+      "scorer": "scibench",
+      "prompt_sha256": "bea1367ad345b813a6624b37b6f29bf8aede19b2b7c486780c232c36ff388fcb"
+    },
+    {
+      "id": "0240:Problem 4.14",
+      "group": "class",
+      "scorer": "scibench",
+      "prompt_sha256": "de3b11f017a638781cbf37b85365d256c95d4123ee3c0385b94de8301e83fa76"
+    },
+    {
+      "id": "0241:Problem 2.20",
+      "group": "class",
+      "scorer": "scibench",
+      "prompt_sha256": "e24aaf410de9be55c8cf1a6ec1aaf656284fcdfda4f6ffb0dc682a07f08699bc"
+    },
+    {
+      "id": "0242:Problem 8.30",
+      "group": "class",
+      "scorer": "scibench",
+      "prompt_sha256": "b050ee659f34fff84b4c324095082e096c25dc8fa78a4d9dbbfcee877ae8767b"
+    },
+    {
+      "id": "0243:Problem 1.38",
+      "group": "class",
+      "scorer": "scibench",
+      "prompt_sha256": "9b9917dde084e35703e62afeb5cfda26440da79f2f0f435037fe6de8c1ca145d"
+    },
+    {
+      "id": "0244:Problem 2.24",
+      "group": "class",
+      "scorer": "scibench",
+      "prompt_sha256": "041327ccb2af34177a9c6be5dc15de0d5fed0cb390b29aed7b98484ac3afaaac"
+    },
+    {
+      "id": "0245:Problem 8.12",
+      "group": "class",
+      "scorer": "scibench",
+      "prompt_sha256": "9625a8f7e9c336e6fe16dcb0e26d07a7a7bc828eeb1329f90399b458fea0973e"
+    },
+    {
+      "id": "0246:Problem 10.18",
+      "group": "class",
+      "scorer": "scibench",
+      "prompt_sha256": "0093394ca5ed3882a72a78189b5a56603655d48e7975fed34f24af7bcf1f0ceb"
+    },
+    {
+      "id": "0247:Problem 8.46",
+      "group": "class",
+      "scorer": "scibench",
+      "prompt_sha256": "41d3efbf53290b60f425c6755bd478625d9089d9a9967f605e1bd9eb43ebc9fe"
+    },
+    {
+      "id": "0248:Problem 9.62",
+      "group": "class",
+      "scorer": "scibench",
+      "prompt_sha256": "a91a4b130d54d3319bb49e8c54dbd4368b8179997f96c1d134ae75038797bb62"
+    },
+    {
+      "id": "0249:Problem 9.36",
+      "group": "class",
+      "scorer": "scibench",
+      "prompt_sha256": "439293d3bca627621becede1ef86ed37ed707d921b1c6765c419c2b6086281b5"
+    },
+    {
+      "id": "0250:Problem 9.12",
+      "group": "class",
+      "scorer": "scibench",
+      "prompt_sha256": "f1238526378a8c9c1c71a715052fefd74f4a13aac9606f8c35f967cbc1574afc"
+    },
+    {
+      "id": "0251:9.22 B.",
+      "group": "class",
+      "scorer": "scibench",
+      "prompt_sha256": "aaebcd8ddf0029aff087b11f3ac2e5d472637be6d234e447ae01f763d7710987"
+    },
+    {
+      "id": "0252:9.42 B.",
+      "group": "class",
+      "scorer": "scibench",
+      "prompt_sha256": "31ca0774dd3a82643e4b03c3fbde4f8c84ab583000163ef2162c536dbeaa2aa7"
+    },
+    {
+      "id": "0253:13.6",
+      "group": "class",
+      "scorer": "scibench",
+      "prompt_sha256": "9dd333825918a23ffd877b09693e8eed21e583a10ab0ea7ffde236b2b9b6ed69"
+    },
+    {
+      "id": "0254:2.6 B.",
+      "group": "class",
+      "scorer": "scibench",
+      "prompt_sha256": "570a218ea3d360b6c6a40635be010e9e8827b91b1adfd5e235f36daaa905e447"
+    },
+    {
+      "id": "0255:14.30",
+      "group": "class",
+      "scorer": "scibench",
+      "prompt_sha256": "241b7b131702373ae1b6ed417517c198a3f1032f08d5698c4d3cfed2771f091f"
+    },
+    {
+      "id": "0256:9.64 C.",
+      "group": "class",
+      "scorer": "scibench",
+      "prompt_sha256": "22f55735bd59ceabf8c8db94d203a00218ee2c419333b8a21bdd3f25cdefef88"
+    },
+    {
+      "id": "0257:10.20",
+      "group": "class",
+      "scorer": "scibench",
+      "prompt_sha256": "a2c5fbaff0186e67817e81a4fdbec6cae9a942177f04f49c1efa3eaa59ade90e"
+    },
+    {
+      "id": "0258:14.32",
+      "group": "class",
+      "scorer": "scibench",
+      "prompt_sha256": "c2bffcb9863d96628ab2c42969bc062674c4931b547f7cda37d00f3cbc38c2ba"
+    },
+    {
+      "id": "0259:2.24 B.",
+      "group": "class",
+      "scorer": "scibench",
+      "prompt_sha256": "9f0495d0f8b004bcb55de22289e58dec464d4e26896387340dfbec2fc26d22e0"
+    },
+    {
+      "id": "0260:9.54",
+      "group": "class",
+      "scorer": "scibench",
+      "prompt_sha256": "3ed3e94d4060ac99529cc2051987093a4364f9026ccb174ef98ddbea6cbf7d5e"
+    },
+    {
+      "id": "0261:1.10 B.",
+      "group": "class",
+      "scorer": "scibench",
+      "prompt_sha256": "f5d09bf402e5768b77c8af940b109ab4968aabdcbd7db786aba0a39a204e0316"
+    },
+    {
+      "id": "0262:8.24 (b)",
+      "group": "class",
+      "scorer": "scibench",
+      "prompt_sha256": "92f37852258ac3d672ad0221425a361a616b77674f75360521d2c3cb15e97d86"
+    },
+    {
+      "id": "0263:9.66 B.",
+      "group": "class",
+      "scorer": "scibench",
+      "prompt_sha256": "b6579a90ed3546f3fe4592e52ade688c1117b0531cde2193bcabb66236da45bc"
+    },
+    {
+      "id": "0264:9.22 A.",
+      "group": "class",
+      "scorer": "scibench",
+      "prompt_sha256": "d8bb91e4019272261486c9c29e1abd1f889af2f295d127fce8e8ff3dbf72ad26"
+    },
+    {
+      "id": "0265:9.64 B.",
+      "group": "class",
+      "scorer": "scibench",
+      "prompt_sha256": "20ec7319471783da49eb24dcb73aecfa086623d0f59af9775684e81cef6bf3a2"
+    },
+    {
+      "id": "0266:9.64 D.",
+      "group": "class",
+      "scorer": "scibench",
+      "prompt_sha256": "26896e72a5fbc1e38c7999172ad7ce1695957521636ee918d0e56bf8699c0919"
+    },
+    {
+      "id": "0267:14.12",
+      "group": "class",
+      "scorer": "scibench",
+      "prompt_sha256": "23a2b7f5ec09ea646fa672f8608d0733be44f1142c1bcade9979fb9853213bcb"
+    },
+    {
+      "id": "0268:9.34 B.",
+      "group": "class",
+      "scorer": "scibench",
+      "prompt_sha256": "f3d78df3ef287bda1cfa430d16f4bed431d6d2a7db886413a69cd09bc1a5e752"
+    },
+    {
+      "id": "0269:10.20 B.",
+      "group": "class",
+      "scorer": "scibench",
+      "prompt_sha256": "fa733d3ad85dd10a66a27158b3693126709a55fa6267dcd4f3b1e0d3af5b0d88"
+    },
+    {
+      "id": "0270:14.20",
+      "group": "class",
+      "scorer": "scibench",
+      "prompt_sha256": "c63db11a3d29260f8b1a0bda24feb890e6ca14cbf2d1d5a6e43f40504cba70b6"
+    },
+    {
+      "id": "0271:9.66 A.",
+      "group": "class",
+      "scorer": "scibench",
+      "prompt_sha256": "27121dfd0346319417f9f6641fb9ba46b4720223ac29463b0029ba2a6059cf86"
+    },
+    {
+      "id": "0272:9.64 A.",
+      "group": "class",
+      "scorer": "scibench",
+      "prompt_sha256": "0ca6d3e0ff25df053b6edfdda92575e1148710b49ac333fb694cc272383523ba"
+    },
+    {
+      "id": "0273:2.18 B.",
+      "group": "class",
+      "scorer": "scibench",
+      "prompt_sha256": "6ee71964f66b9919ed78a03f1203c4f6319654f269f8a0fa52c951849f5061df"
+    },
+    {
+      "id": "0274:10.12",
+      "group": "class",
+      "scorer": "scibench",
+      "prompt_sha256": "2b1b8c3fb411fa2a4bf0e22769ae2f76cdaec7e3ba3d0b6531884f4a248eddee"
+    },
+    {
+      "id": "0275:2.54 B.",
+      "group": "class",
+      "scorer": "scibench",
+      "prompt_sha256": "713cfde2d11747ed61525ddd779590d6564b0cd8f13ba0b5e42b7461a18b9268"
+    },
+    {
+      "id": "0276:2.2",
+      "group": "class",
+      "scorer": "scibench",
+      "prompt_sha256": "cf8eb51fbbce426117959f52ed3423c10221e7cda048865f0de5773cfbedc624"
+    },
+    {
+      "id": "0277:8.4",
+      "group": "class",
+      "scorer": "scibench",
+      "prompt_sha256": "b6ae10d019e6a8f28490aef06d10b2f67d2696900c3382e3c8b81f480f3702cc"
+    },
+    {
+      "id": "0278:2.6",
+      "group": "class",
+      "scorer": "scibench",
+      "prompt_sha256": "657a8c639e550e83db7b7f01e2787b0be4131e7bba098e7771893819e8f9db7a"
+    },
+    {
+      "id": "0279:8.5",
+      "group": "class",
+      "scorer": "scibench",
+      "prompt_sha256": "0a0581d962418b264e96dca6c828e188cfdb3a0cd5143c94a95180ffb8fa4280"
+    },
+    {
+      "id": "0280:5.5",
+      "group": "class",
+      "scorer": "scibench",
+      "prompt_sha256": "e488a0c5f3bcb91bd12741a527b98bd445b9b017ad9bc75cca6131626650a974"
+    },
+    {
+      "id": "0281:7.10",
+      "group": "class",
+      "scorer": "scibench",
+      "prompt_sha256": "a3a1adacc78c33d5a757c5caf32d5c387a9556bcf597d963a45d5bf7de9b7ee1"
+    },
+    {
+      "id": "0282:9.12",
+      "group": "class",
+      "scorer": "scibench",
+      "prompt_sha256": "fed7c0719f341e790bf682b9c3efcf576a92d9bbf893faf0860e12bc99f0e249"
+    },
+    {
+      "id": "0283:page 130-7",
+      "group": "diff",
+      "scorer": "scibench",
+      "prompt_sha256": "d7b8926fbf2b3bd0e4d988add708ab7125bb8fcc26cfa62131de7c89c9379557"
+    },
+    {
+      "id": "0284:Page 59-1",
+      "group": "diff",
+      "scorer": "scibench",
+      "prompt_sha256": "83e533237ca6834486f7f3920a0f984bb86b8a0548c9ffb013154ff3ca1ce204"
+    },
+    {
+      "id": "0285:page203-13",
+      "group": "diff",
+      "scorer": "scibench",
+      "prompt_sha256": "b24ed574f3be882648dcb498f95472c901cf4bd22e92575e4de8269c98197401"
+    },
+    {
+      "id": "0286:Page 40-30",
+      "group": "diff",
+      "scorer": "scibench",
+      "prompt_sha256": "8a315d162eb9138e0fadd0752643de7597049a0ecd384265657178b542392a47"
+    },
+    {
+      "id": "0287:page336-16",
+      "group": "diff",
+      "scorer": "scibench",
+      "prompt_sha256": "78ba93802b94a148926d22a64ef6db1ae3cda856816d8a18a1497077f284f316"
+    },
+    {
+      "id": "0288:page 60-7",
+      "group": "diff",
+      "scorer": "scibench",
+      "prompt_sha256": "aa20469a9bb660bde2e025cadd4e6a92a6c8c958a8370b50aa724e7d37473e60"
+    },
+    {
+      "id": "0289:page202-5",
+      "group": "diff",
+      "scorer": "scibench",
+      "prompt_sha256": "ad8da1b4abdbdb1481e8e5ff69bb4559413d2c5d0a3d1c9c78183ad628e56080"
+    },
+    {
+      "id": "0290:page372-8",
+      "group": "diff",
+      "scorer": "scibench",
+      "prompt_sha256": "3d9a6ad31daa150233df84d5dfa872195f5e332d527e5620650897908151d419"
+    },
+    {
+      "id": "0291:page172-15",
+      "group": "diff",
+      "scorer": "scibench",
+      "prompt_sha256": "b9271b2fd62aee65800afef2d3335552cadf81c84da89ccc6894c1563b344747"
+    },
+    {
+      "id": "0292:page131-9",
+      "group": "diff",
+      "scorer": "scibench",
+      "prompt_sha256": "da63f6e49c3c0b93a31440ec07bf2c99ab5cdc888929100dbb5a9e300988d24a"
+    },
+    {
+      "id": "0293:page344-15",
+      "group": "diff",
+      "scorer": "scibench",
+      "prompt_sha256": "948dbe3e19ed1c8d486c7b225c117d940625779c6a7e119ca27253d6df0b434d"
+    },
+    {
+      "id": "0294:page203-18",
+      "group": "diff",
+      "scorer": "scibench",
+      "prompt_sha256": "fa557ec05980c88e3764499f90fdadb59205e4b65ba4f158ab4ad44dd67e2c45"
+    },
+    {
+      "id": "0295:page156-34",
+      "group": "diff",
+      "scorer": "scibench",
+      "prompt_sha256": "be133d1398889e1b156c07e26bdf4fa2cf9fd06a0c8a77c2f14860ccb7aa800c"
+    },
+    {
+      "id": "0296:page163-24",
+      "group": "diff",
+      "scorer": "scibench",
+      "prompt_sha256": "1592a5e3cfd7357214c5abddcdbd2bd65c6cb034fb48fbfef21be6565cb9bea4"
+    },
+    {
+      "id": "0297:Page 49 27",
+      "group": "diff",
+      "scorer": "scibench",
+      "prompt_sha256": "80784db2508ad91f38fc942abf94d25c249743933e31337a6c81c6b793a7db7f"
+    },
+    {
+      "id": "0298:page144-25",
+      "group": "diff",
+      "scorer": "scibench",
+      "prompt_sha256": "db0fb33af1c16b52c1b53e515af810607deb63cac6a3ce9354e5711d855099ca"
+    },
+    {
+      "id": "0299:Page 49 28",
+      "group": "diff",
+      "scorer": "scibench",
+      "prompt_sha256": "b2be4d858bf25367b2e9efe7a6c5a198535619c97f8498e154dc1fd71ea97c8f"
+    },
+    {
+      "id": "0300:page66-28",
+      "group": "diff",
+      "scorer": "scibench",
+      "prompt_sha256": "f39654bc5bbb80b9d00bee75a4ef50ca00767adcbae128c7946c92ab2cc5b7b3"
+    },
+    {
+      "id": "0301:page 61-10",
+      "group": "diff",
+      "scorer": "scibench",
+      "prompt_sha256": "f9a2034e852d1688649ac5b1fca1d4a3ebb6a93d9feb06fcecae6724948bb310"
+    },
+    {
+      "id": "0302:page216-11",
+      "group": "diff",
+      "scorer": "scibench",
+      "prompt_sha256": "63d9d27fbf67efbca5df07f8a7611bee5df421b1c83cb1dad7e3f2238e20ae3e"
+    },
+    {
+      "id": "0303:page61-11",
+      "group": "diff",
+      "scorer": "scibench",
+      "prompt_sha256": "5baf891fece408923e66f16b6fb177e8a32f86ecfaadd0f433cb9d1b97fbe07c"
+    },
+    {
+      "id": "0304:Page 40 29",
+      "group": "diff",
+      "scorer": "scibench",
+      "prompt_sha256": "de997726210b4071cc8af20bff3aea497f9f44c960210ea6a519b95d49f1fbe3"
+    },
+    {
+      "id": "0305:page 131-8",
+      "group": "diff",
+      "scorer": "scibench",
+      "prompt_sha256": "b2faa24670bbb1099a06b57b647deef6efad345ccb0e225d212d857dd5679c08"
+    },
+    {
+      "id": "0306:page 66-28",
+      "group": "diff",
+      "scorer": "scibench",
+      "prompt_sha256": "54aa4c8416836c5497096498c6cd346cc615175116cd7dd7f07e40b78f9763fc"
+    },
+    {
+      "id": "0307:page202-6",
+      "group": "diff",
+      "scorer": "scibench",
+      "prompt_sha256": "55722b9d0d6039fdea2c55bfd0c5dd9f8460da8d03de65d37ba77990d08b8b55"
+    },
+    {
+      "id": "0308:page 60-6",
+      "group": "diff",
+      "scorer": "scibench",
+      "prompt_sha256": "6939749cda50b752f21ac1b97aa30b7625b04c9cad1de1e3b17cab5c734c68f5"
+    },
+    {
+      "id": "0309:page144-21",
+      "group": "diff",
+      "scorer": "scibench",
+      "prompt_sha256": "e26234350265a956ff8776970074424b85e320c7745b75265dc909b8f265ac35"
+    },
+    {
+      "id": "0310:page156-35",
+      "group": "diff",
+      "scorer": "scibench",
+      "prompt_sha256": "458ea7da992cb3a3f463e2844ce70a63098200bda95a4c7f4f213fa74a9e9ac2"
+    },
+    {
+      "id": "0311:Page 17 14",
+      "group": "diff",
+      "scorer": "scibench",
+      "prompt_sha256": "8c10bdd16d4680aa87e83effc928e9cea847281389fcf7dd64e82e5da1a65d9b"
+    },
+    {
+      "id": "0312:Page 60-3",
+      "group": "diff",
+      "scorer": "scibench",
+      "prompt_sha256": "3f37086e234d4b7a17be1e3906f8f8fcaa386feeb0fa6763d3384e5a962615f2"
+    },
+    {
+      "id": "0313:page 60-8",
+      "group": "diff",
+      "scorer": "scibench",
+      "prompt_sha256": "ef86a79a7be06b17bfeb65b66f9698c55b3e4ea93c9cf6951bd8bf76f0022d87"
+    },
+    {
+      "id": "0314:page164-26",
+      "group": "diff",
+      "scorer": "scibench",
+      "prompt_sha256": "cbb26ec61765426f62bc15d1772887e7661a1d38bbc41dafe438499c0dffc3b6"
+    },
+    {
+      "id": "0315:page344-14",
+      "group": "diff",
+      "scorer": "scibench",
+      "prompt_sha256": "ef340f0d93ecbdb12cb9b9d8f18e0fb6c8b6bbdcf49aee365b367eebaa19a1d2"
+    },
+    {
+      "id": "0316:Page 40 28",
+      "group": "diff",
+      "scorer": "scibench",
+      "prompt_sha256": "7ddc12dda52b0abe4c9fb0f2a7154c159611291b898bf399636a4385960591ba"
+    },
+    {
+      "id": "0317:Section 1.2, page 15 12. (a)",
+      "group": "diff",
+      "scorer": "scibench",
+      "prompt_sha256": "4aba4cab2b1b4ecd97c82d348dd495fa1dd9f3b5f6972d2e3c9ae8cd0561544d"
+    },
+    {
+      "id": "0318:page62-16",
+      "group": "diff",
+      "scorer": "scibench",
+      "prompt_sha256": "d1cf0c22b462e3053274cb2ea0ec3ffd12f4fe2ccccf34c8c7f6a525a1a01c14"
+    },
+    {
+      "id": "0319:page144-22",
+      "group": "diff",
+      "scorer": "scibench",
+      "prompt_sha256": "2a13f83cce34fae1b753c2da36662bc473cc0afee1931503366f46acea350935"
+    },
+    {
+      "id": "0320:page145-26",
+      "group": "diff",
+      "scorer": "scibench",
+      "prompt_sha256": "c0c07effec8fb2c6117e61696a07d0c8b0ee30cbe807fef7de167771d92b1634"
+    },
+    {
+      "id": "0321:page61-10",
+      "group": "diff",
+      "scorer": "scibench",
+      "prompt_sha256": "cf2952bcfa7f3f0619bd71eca59964b10cf8a5739fdbe8b8dc2770074e9bd563"
+    },
+    {
+      "id": "0322:page593-8",
+      "group": "diff",
+      "scorer": "scibench",
+      "prompt_sha256": "0bae25355806d39b2b5fcc66d231142eb4d225ddd26728fb80dedba0744b8ab0"
+    },
+    {
+      "id": "0323:page131-13",
+      "group": "diff",
+      "scorer": "scibench",
+      "prompt_sha256": "34fd512bdc60c34e5e811d17becab1a8ca82c10b8e4b46dbf7ca83eed529aeb7"
+    },
+    {
+      "id": "0324:page131-10",
+      "group": "diff",
+      "scorer": "scibench",
+      "prompt_sha256": "bd654880c29b5b3fd6254a02e203a7df7430d2c2e9f5f271918ffe0bb5771377"
+    },
+    {
+      "id": "0325:page619-18",
+      "group": "diff",
+      "scorer": "scibench",
+      "prompt_sha256": "db5ee316c799294e20a1fdc197adb17fc181e353cf3da8171c1ff26d1e7951ce"
+    },
+    {
+      "id": "0326:page277-37",
+      "group": "diff",
+      "scorer": "scibench",
+      "prompt_sha256": "331255d964033c5ba5d1394a99c5480660d55d73a60353ae7d01065db9d58f5b"
+    },
+    {
+      "id": "0327:Page 60-5",
+      "group": "diff",
+      "scorer": "scibench",
+      "prompt_sha256": "048f2308106ab26cd965837aa103a59541fc8e18fe80096f40e0d6d5b14a9cb1"
+    },
+    {
+      "id": "0328:page203-17",
+      "group": "diff",
+      "scorer": "scibench",
+      "prompt_sha256": "533393a3f4180ed9cbfae381a55c99945339c2a6fbc1be637d2406a4f040e743"
+    },
+    {
+      "id": "0329:Page 18 19",
+      "group": "diff",
+      "scorer": "scibench",
+      "prompt_sha256": "cee110fbd9ed3c8ebe7799c1c4e9206aa4d45964d44b85ee42a0f2fd5c5e7e3a"
+    },
+    {
+      "id": "0330:1 25(c)",
+      "group": "diff",
+      "scorer": "scibench",
+      "prompt_sha256": "d19a10c519fda126c655af6c031e1f3c377f4b3a107efecf3c4a16afa39618f5"
+    },
+    {
+      "id": "0331:page163-23",
+      "group": "diff",
+      "scorer": "scibench",
+      "prompt_sha256": "d05f1bca240a92f04e757d1f941030158b361d6f3f3379a0a1b91082454e21b6"
+    },
+    {
+      "id": "0332:page172-18",
+      "group": "diff",
+      "scorer": "scibench",
+      "prompt_sha256": "c4fcec5a0f4b0a9c1cac91227c3251a7b0dc26c7d08601b27b93062338806439"
+    },
+    {
+      "id": "0333:2.3.2",
+      "group": "diff",
+      "scorer": "scibench",
+      "prompt_sha256": "665f94f700748ef37c002fe0c3eca62e63b79f7a410757007633bc616d1c810e"
+    },
+    {
+      "id": "0334:3.7.2",
+      "group": "diff",
+      "scorer": "scibench",
+      "prompt_sha256": "f565e275a61a1c69e213914a2b83c5a5e72280bb65d4372de20853e7e5576f84"
+    },
+    {
+      "id": "0335:2.3.1",
+      "group": "diff",
+      "scorer": "scibench",
+      "prompt_sha256": "dc0b31bde3bfc8ebe23b8c293d03e56c77a0ada55738831c0e9ea3f4dc996d4a"
+    },
+    {
+      "id": "0336:3.7.2",
+      "group": "diff",
+      "scorer": "scibench",
+      "prompt_sha256": "0921fc9dbab0e555ccefaedc9d2bec2478bfd42af3a5ee4f7e8b24bdea9d9408"
+    },
+    {
+      "id": "0337:2.5.1",
+      "group": "diff",
+      "scorer": "scibench",
+      "prompt_sha256": "cfdf7bbe47bb3c6314e67b523a4fbe027e7d5c8a78d385432dddbfacc534b663"
+    },
+    {
+      "id": "0338:3.01",
+      "group": "fund",
+      "scorer": "scibench",
+      "prompt_sha256": "595e3248a16a9a37aa17d85634dcd1bc18affb748475458c6a74d0163d5c14c6"
+    },
+    {
+      "id": "0339:4.06",
+      "group": "fund",
+      "scorer": "scibench",
+      "prompt_sha256": "db7aeabea87da8c799890283a7122d712f5c9f3230abe383095806a6d5e1d3cd"
+    },
+    {
+      "id": "0340:1.01",
+      "group": "fund",
+      "scorer": "scibench",
+      "prompt_sha256": "2c1b799df234d16819060a3b9c47a6184727ad97befb897c3b2f316e63680750"
+    },
+    {
+      "id": "0341:2.01",
+      "group": "fund",
+      "scorer": "scibench",
+      "prompt_sha256": "5a47c899d6409c59a98014be6c1f7650fe5095e98b99d9448fcf88bfc4e728f7"
+    },
+    {
+      "id": "0342:1.02",
+      "group": "fund",
+      "scorer": "scibench",
+      "prompt_sha256": "5440cb93dafdad05b0d98e2263cb950d001a9461c75555f50ed4edc37e3e491e"
+    },
+    {
+      "id": "0343:3.05",
+      "group": "fund",
+      "scorer": "scibench",
+      "prompt_sha256": "32a6e9813dddb67ea203a781fafb03be6def4e96dca22a2c1efce13917237dc9"
+    },
+    {
+      "id": "0344:7.03",
+      "group": "fund",
+      "scorer": "scibench",
+      "prompt_sha256": "dbb6e26d3e6b8fe33b8871b5fa82b69bbe74390f98cc302428cc0ac35e379bcd"
+    },
+    {
+      "id": "0345:7.08",
+      "group": "fund",
+      "scorer": "scibench",
+      "prompt_sha256": "d1f8c7b542eb81c6fa6c339bcc407ab77f5e2447e21288777eae04ecbcb594d3"
+    },
+    {
+      "id": "0346:Question 21.75",
+      "group": "fund",
+      "scorer": "scibench",
+      "prompt_sha256": "414dcece4ca7925f4388c6b714125626995db97d96dcd7bd0736457bc10e4f70"
+    },
+    {
+      "id": "0347:Question 21.19",
+      "group": "fund",
+      "scorer": "scibench",
+      "prompt_sha256": "765798e5a615e42d2c47da38f5088d07280a924eb4b2fb825c3a64e769ea5d74"
+    },
+    {
+      "id": "0348:Question 22.11",
+      "group": "fund",
+      "scorer": "scibench",
+      "prompt_sha256": "0fc7e3b23a441d1a569adaa9b30de1c1df1d8c62c3f1d9b23dfdc889ff24809d"
+    },
+    {
+      "id": "0349:Question 23.53",
+      "group": "fund",
+      "scorer": "scibench",
+      "prompt_sha256": "32eb217225d50ed74fdae575c970dcc36bba3585facfaeb231a0d2ea04615ea0"
+    },
+    {
+      "id": "0350:Question 23.45",
+      "group": "fund",
+      "scorer": "scibench",
+      "prompt_sha256": "c4350af7df5ecd6ce7821cff64db0c0c3772e61ed6765a702cac4bb2919e7e41"
+    },
+    {
+      "id": "0351:Question 22.51",
+      "group": "fund",
+      "scorer": "scibench",
+      "prompt_sha256": "68f1e60979e8c867d62ac078c9a7471956c1340230f1cf76539d8e2919a50c34"
+    },
+    {
+      "id": "0352:Question 21.69",
+      "group": "fund",
+      "scorer": "scibench",
+      "prompt_sha256": "2dfad4fd60660d821cac27d6d6e1e35cf5709deea635c6c090641e2060cf0b20"
+    },
+    {
+      "id": "0353:Question 22.73",
+      "group": "fund",
+      "scorer": "scibench",
+      "prompt_sha256": "b96e87e94c30b0f89cc1f764ec1ea4650a36e7baad97b130e0229ee8780f47fe"
+    },
+    {
+      "id": "0354:Question 22.69",
+      "group": "fund",
+      "scorer": "scibench",
+      "prompt_sha256": "ab891809e2133ad166274570ec10ff697ea512b836649412c923a634f5a69764"
+    },
+    {
+      "id": "0355:Question 22.59",
+      "group": "fund",
+      "scorer": "scibench",
+      "prompt_sha256": "7842349c4af0440ae21ab53cc436df12a750a3b03a4e128c5e1b1e84add008ba"
+    },
+    {
+      "id": "0356:Question 21.57",
+      "group": "fund",
+      "scorer": "scibench",
+      "prompt_sha256": "ee74e65ab01dbe8a8b42d8754de5ceb5d50ab9e94deee73cbbea42832a5e907a"
+    },
+    {
+      "id": "0357:Question 21.3",
+      "group": "fund",
+      "scorer": "scibench",
+      "prompt_sha256": "880d0e411ee0a0da82dee626a70188b92a07b14a0db6de44a49cc978239193a1"
+    },
+    {
+      "id": "0358:Question 21.61",
+      "group": "fund",
+      "scorer": "scibench",
+      "prompt_sha256": "43f36fd26c00f93fdf9f6262bdfde739446175ad6bb18e026f21089f3a3b8ff6"
+    },
+    {
+      "id": "0359:Question 22.77",
+      "group": "fund",
+      "scorer": "scibench",
+      "prompt_sha256": "4f5ea0cfa1a6722c643a25eb6f2a08bb3c807441d70ffd8a23b2e3b7db44b803"
+    },
+    {
+      "id": "0360:Question 22.43",
+      "group": "fund",
+      "scorer": "scibench",
+      "prompt_sha256": "cee62593731d79fb22f1b1e242b4a0fcf0ab11be48eacbe9a81ab30725f67ea6"
+    },
+    {
+      "id": "0361:Question 22.3",
+      "group": "fund",
+      "scorer": "scibench",
+      "prompt_sha256": "fa2cdbea7b77af27773ab263c61e62489c5079023df5065070a599ebdd47ee72"
+    },
+    {
+      "id": "0362:Question 21.21",
+      "group": "fund",
+      "scorer": "scibench",
+      "prompt_sha256": "3b3891f4ce68a93bb069edc89676bb00868e634b60a06be139e839b966f8d323"
+    },
+    {
+      "id": "0363:Question 23.41",
+      "group": "fund",
+      "scorer": "scibench",
+      "prompt_sha256": "247967f28b7c66a2e327ca38efa80c3b3a623c01a207f2783c0d54657f9addce"
+    },
+    {
+      "id": "0364:Question 23.37",
+      "group": "fund",
+      "scorer": "scibench",
+      "prompt_sha256": "079fe239070c8a76ac520ffb9218f3097ef6dc93537f4893690af69c08fd88cf"
+    },
+    {
+      "id": "0365:Question 21.49",
+      "group": "fund",
+      "scorer": "scibench",
+      "prompt_sha256": "3586756e5f18f07b2e3e3a2c1d12574b11fbdb4e407de0dbd00884d0d215689a"
+    },
+    {
+      "id": "0366:Question 21.73",
+      "group": "fund",
+      "scorer": "scibench",
+      "prompt_sha256": "498d01c09fb6ffb392f3e4275aece04be056c46179673e9c0b0d998524b8b867"
+    },
+    {
+      "id": "0367:Question 22.35",
+      "group": "fund",
+      "scorer": "scibench",
+      "prompt_sha256": "aad4263a7d8431c3dc3107b625fdbc76b0f0a65fa12d30a029bb04eb3f034ce0"
+    },
+    {
+      "id": "0368:Question 21.55",
+      "group": "fund",
+      "scorer": "scibench",
+      "prompt_sha256": "4dd0ab55dd7bc34276e3aebde54d1ab2480d5ea773389abe3d4622930a280567"
+    },
+    {
+      "id": "0369:Question 21.71",
+      "group": "fund",
+      "scorer": "scibench",
+      "prompt_sha256": "8b88442f214969cf71277376361de4976a4f82fbfd1c75939228106cebaa3cdb"
+    },
+    {
+      "id": "0370:Question 21.5",
+      "group": "fund",
+      "scorer": "scibench",
+      "prompt_sha256": "25ac4990207b0ee640ebcd5c7f2f31bb75497c38822b9a2905a62e238dc7c5bf"
+    },
+    {
+      "id": "0371:Question 22.5",
+      "group": "fund",
+      "scorer": "scibench",
+      "prompt_sha256": "b7ca9723b86ba67d3714bb5ab107dc62b78746e48c50d399514d0567077a893a"
+    },
+    {
+      "id": "0372:Question 22.39",
+      "group": "fund",
+      "scorer": "scibench",
+      "prompt_sha256": "0967f1fb06a10069dee3750102a871016a55bea63d3fae1292f8eb314cc41a47"
+    },
+    {
+      "id": "0373:Question 21.15",
+      "group": "fund",
+      "scorer": "scibench",
+      "prompt_sha256": "43387b4b3c3e499d0aae08d9f3ad228916580d597419cc87df5b45748155496c"
+    },
+    {
+      "id": "0374:Question 22.45",
+      "group": "fund",
+      "scorer": "scibench",
+      "prompt_sha256": "fb675ca8fdbacf73ab469069cf35e9fb6ef1e96317be0fae24daa670327bf34a"
+    },
+    {
+      "id": "0375:Question 21.31",
+      "group": "fund",
+      "scorer": "scibench",
+      "prompt_sha256": "5d3d7d56d1b6ebe678ac95a105745382347bd922d041b819f3061b5ec1a1d2e8"
+    },
+    {
+      "id": "0376:Question 22.81",
+      "group": "fund",
+      "scorer": "scibench",
+      "prompt_sha256": "0eaecc715510db8d8639fce60f55df3f69188cfaffb4a696dd025beb4bccb68d"
+    },
+    {
+      "id": "0377:Question 21.9",
+      "group": "fund",
+      "scorer": "scibench",
+      "prompt_sha256": "897ab862c255775c7c2b97fe96bf9a1bbb9994882070cb58639e149b03cee743"
+    },
+    {
+      "id": "0378:Question 22.55",
+      "group": "fund",
+      "scorer": "scibench",
+      "prompt_sha256": "708dbaaac7aa06ee5b20e4d3a5e81dd483e9843c9175321081a35b25a3b3e38c"
+    },
+    {
+      "id": "0379:Question 21.63",
+      "group": "fund",
+      "scorer": "scibench",
+      "prompt_sha256": "49703554a36a25b362812c0bc12ca2050acfbfc8ce157000505acbbd0855e07f"
+    },
+    {
+      "id": "0380:Question 21.67",
+      "group": "fund",
+      "scorer": "scibench",
+      "prompt_sha256": "efa5c48aeff8a91eb22498cb4990da8dfdc27dfe52888a1d5a3842e76bb4b1d4"
+    },
+    {
+      "id": "0381:Question 23.21",
+      "group": "fund",
+      "scorer": "scibench",
+      "prompt_sha256": "0f4fbb9c1a1f82dd8c494e9bddad79d3991fd1495bebee037529c5bccda90a1c"
+    },
+    {
+      "id": "0382:Question 21.47",
+      "group": "fund",
+      "scorer": "scibench",
+      "prompt_sha256": "ed7f0549e131ddc6da084218e9493f8e79b1edaa42d83ada67247387119602b9"
+    },
+    {
+      "id": "0383:Question 23.13",
+      "group": "fund",
+      "scorer": "scibench",
+      "prompt_sha256": "a1648e5b3dfb791caaa7a1db065d65926372e71dbd984114da836569e0a2346f"
+    },
+    {
+      "id": "0384:Question 21.53",
+      "group": "fund",
+      "scorer": "scibench",
+      "prompt_sha256": "a964b6327e41e05e3507d3074503369a41aabd91c0f2a6de90cff402d490510d"
+    },
+    {
+      "id": "0385:Question 22.57",
+      "group": "fund",
+      "scorer": "scibench",
+      "prompt_sha256": "40cdb66cfcb489c8bc44860e412dfbc0f968cfb1152cf2b50e30424cca5368e8"
+    },
+    {
+      "id": "0386:Question 21.41",
+      "group": "fund",
+      "scorer": "scibench",
+      "prompt_sha256": "8eeace68f4de92ca5cfeda481c3b8bd489b53d3717bf11854569d24edbe8afb6"
+    },
+    {
+      "id": "0387:Question 21.65",
+      "group": "fund",
+      "scorer": "scibench",
+      "prompt_sha256": "4541871b7e3a41824c4e90889f8977e6cbb4ba149ba395665d33ba3624bf8b20"
+    },
+    {
+      "id": "0388:Question 22.49",
+      "group": "fund",
+      "scorer": "scibench",
+      "prompt_sha256": "6fb8dd14dd38a65d442dd1f5884f104fe5d4ba67dd55a14912614af9ebc4615c"
+    },
+    {
+      "id": "0389:Question 23.31",
+      "group": "fund",
+      "scorer": "scibench",
+      "prompt_sha256": "88e4fb020543e9397bee7e7fae1e6447d0fff768cb33913575ba9e8cb2d8c16a"
+    },
+    {
+      "id": "0390:Question 23.7",
+      "group": "fund",
+      "scorer": "scibench",
+      "prompt_sha256": "fb0c3a04cb59aabd5fe4c7e80d6aa5fa13c2ca2fa780eace5c43e1a3a70dad21"
+    },
+    {
+      "id": "0391:Question 23.23",
+      "group": "fund",
+      "scorer": "scibench",
+      "prompt_sha256": "6fbeed1f7f968dcba577598ae2190ea1085fbe0fbb58ebd4f6a01fbd3d7989c9"
+    },
+    {
+      "id": "0392:Question 22.63",
+      "group": "fund",
+      "scorer": "scibench",
+      "prompt_sha256": "9b9819b3de3a4b3004e50585bb55c5dea90bfa3dfde6da9336b082a00face6e3"
+    },
+    {
+      "id": "0393:Question 21.25",
+      "group": "fund",
+      "scorer": "scibench",
+      "prompt_sha256": "aaf9c8d1712aea3b9a750b1f5f0387833a0b72e083809033fab766146c434792"
+    },
+    {
+      "id": "0394:Question 23.47",
+      "group": "fund",
+      "scorer": "scibench",
+      "prompt_sha256": "ec7945b22c618cd1e298b55658f121c81db5720456ffdfe813b8aa25a23dc7b8"
+    },
+    {
+      "id": "0395:Question 23.19",
+      "group": "fund",
+      "scorer": "scibench",
+      "prompt_sha256": "a27bc18a7ecaea199b409fb7184199bcb672695f78159e67868fac319f77b779"
+    },
+    {
+      "id": "0396:Question 22.71",
+      "group": "fund",
+      "scorer": "scibench",
+      "prompt_sha256": "6880123f9beba68873698d9cea442d3c154fc5fc7765279fff8ff24ef1b06a5a"
+    },
+    {
+      "id": "0397:Question 21.33",
+      "group": "fund",
+      "scorer": "scibench",
+      "prompt_sha256": "734e0060ebc74a7b64de29d49f05bc20fe2094a4d98c2e81596017fd0f4ef0c1"
+    },
+    {
+      "id": "0398:Question 22.41",
+      "group": "fund",
+      "scorer": "scibench",
+      "prompt_sha256": "be993f6d00abb78ee690db3838c3ad92167e7cde669d9e36715ab3e92c2b5ec9"
+    },
+    {
+      "id": "0399:Question 22.83",
+      "group": "fund",
+      "scorer": "scibench",
+      "prompt_sha256": "7e09205f44a0c8d2755a482f08b0b89454364aa6a2708de3588fcff592112689"
+    },
+    {
+      "id": "0400:Question 21.59",
+      "group": "fund",
+      "scorer": "scibench",
+      "prompt_sha256": "439b97d93e3f2069b7d01783f6cfc0b93d8a1d85532ece90dc790bfbd43f5a52"
+    },
+    {
+      "id": "0401:Question 23.17",
+      "group": "fund",
+      "scorer": "scibench",
+      "prompt_sha256": "92edb0f3f3d387687e8265a2ab4ea2369d0f14dcb603862fc3fd3974a9abe508"
+    },
+    {
+      "id": "0402:Question 21.27",
+      "group": "fund",
+      "scorer": "scibench",
+      "prompt_sha256": "ce2d75b1027cb63913da079fc59ba6295499a3947440e2a466c57682c35e80e2"
+    },
+    {
+      "id": "0403:Question 21.45",
+      "group": "fund",
+      "scorer": "scibench",
+      "prompt_sha256": "a1f9eb5340919a390d6b1f8a09ab0735bff4da27ffa4881961427bc26e8848ad"
+    },
+    {
+      "id": "0404:Question 22.67",
+      "group": "fund",
+      "scorer": "scibench",
+      "prompt_sha256": "81165ec9a980a09541eaaa0622c5be0025d63a314a3f54abdc837ef4ac5c4a02"
+    },
+    {
+      "id": "0405:Question 23.27",
+      "group": "fund",
+      "scorer": "scibench",
+      "prompt_sha256": "65cfab8911ae0824004e508da55ab544578ba3fcce2c24c37efe52cfe192bfcb"
+    },
+    {
+      "id": "0406:Question 22.47",
+      "group": "fund",
+      "scorer": "scibench",
+      "prompt_sha256": "2736a2655f66267e0b103f6c593a452b56421000951e34d92618d399771f1bb4"
+    },
+    {
+      "id": "0407:Question 23.25",
+      "group": "fund",
+      "scorer": "scibench",
+      "prompt_sha256": "458a712ae57d418e0e1bffa2e21a887755baf9a347b9639ab617c0d91fef5ad8"
+    },
+    {
+      "id": "0408:Question 21.51",
+      "group": "fund",
+      "scorer": "scibench",
+      "prompt_sha256": "558664beee94c3d6f9614f1cd27b237814a1b64d63252a2c0fe10b58a740557e"
+    },
+    {
+      "id": "0409:8.04",
+      "group": "fund",
+      "scorer": "scibench",
+      "prompt_sha256": "41875c9935c5f63ac67b0e5db7a78c5d45f0ba2324a9d5b119cc0383ea1e2501"
+    },
+    {
+      "id": "0410:13.05",
+      "group": "fund",
+      "scorer": "scibench",
+      "prompt_sha256": "46dd4e55e96d3e78c78bbb9c6d1ee7a55a33d9c941d35b731b282637060a0e05"
+    },
+    {
+      "id": "0411:10.11",
+      "group": "fund",
+      "scorer": "scibench",
+      "prompt_sha256": "4f809c1cf7a0ebd799ed85d8bde780f0eefce99e4cc0a6fb580c1fe8a77644a4"
+    },
+    {
+      "id": "0412:8.05",
+      "group": "fund",
+      "scorer": "scibench",
+      "prompt_sha256": "6d6a4cc388fbed601c52968cb3138e5d0d9f5245a01aa1072fefeb73d1ef76a1"
+    },
+    {
+      "id": "0413:10.04",
+      "group": "fund",
+      "scorer": "scibench",
+      "prompt_sha256": "573fb9ffb2892e15018cf925ceed2ec94566bb958c49d8fbd71a8c49ac85ccda"
+    },
+    {
+      "id": "0414:14.01",
+      "group": "fund",
+      "scorer": "scibench",
+      "prompt_sha256": "1a84418ef68dabb61526c86034b3b200918a8adc7b1b731b10ea7bf0768f3145"
+    },
+    {
+      "id": "0415:13.02",
+      "group": "fund",
+      "scorer": "scibench",
+      "prompt_sha256": "d6319bea40a65838fd3d8fa9ebef29d992ad11fe8beaedfbe2ea2253a8565441"
+    },
+    {
+      "id": "0416:9.03",
+      "group": "fund",
+      "scorer": "scibench",
+      "prompt_sha256": "01273479c0771535a0a214e109489c24d3479026756ee5fc591afdce294eba31"
+    },
+    {
+      "id": "0417:13.03",
+      "group": "fund",
+      "scorer": "scibench",
+      "prompt_sha256": "999ebc5a64cb01972df80946829582b3aa1fb97b66e01417e09004f43bf14b54"
+    },
+    {
+      "id": "0418:8.03",
+      "group": "fund",
+      "scorer": "scibench",
+      "prompt_sha256": "f7af4e658c02e07e2d438799e03ab17855be4782fdd74658764af4c870b79cb1"
+    },
+    {
+      "id": "0419:37.7(a)",
+      "group": "matter",
+      "scorer": "scibench",
+      "prompt_sha256": "68a2cf7645af6b141eb1dfbe6a48b6bbef16784877b7909cdceec507546066b2"
+    },
+    {
+      "id": "0420:55.4(a)",
+      "group": "matter",
+      "scorer": "scibench",
+      "prompt_sha256": "d91060b48283eab9b96dcd4ccd2340c05164d8b87cc25d75c349500a498286ea"
+    },
+    {
+      "id": "0421:69.2(a)",
+      "group": "matter",
+      "scorer": "scibench",
+      "prompt_sha256": "414b56b4fd2c47d726ea692ad1b97571c6c0d8a46c2045f06a656e699cd70c60"
+    },
+    {
+      "id": "0422:69.3",
+      "group": "matter",
+      "scorer": "scibench",
+      "prompt_sha256": "0481575233ea84ed3ddcbc0acdbd8df373c146092157dd5c95f7288440a8fb98"
+    },
+    {
+      "id": "0423:11.3(a)",
+      "group": "matter",
+      "scorer": "scibench",
+      "prompt_sha256": "e2c609c31d219daa931f51ab7f991afde8e519708022e454f0e9254fdc0fe0de"
+    },
+    {
+      "id": "0424:66.5(a)",
+      "group": "matter",
+      "scorer": "scibench",
+      "prompt_sha256": "85bb6fd06ba198d108c01b6658593b438785d4a98c9c960e674540f95c59bba5"
+    },
+    {
+      "id": "0425:39.1(a)",
+      "group": "matter",
+      "scorer": "scibench",
+      "prompt_sha256": "ac18975f86404d792b158a6de0c5e82ae6fcfc8aca68081a424b17f1325d5c0a"
+    },
+    {
+      "id": "0426:37.1",
+      "group": "matter",
+      "scorer": "scibench",
+      "prompt_sha256": "c1c21db4a55e6cf06018aa01da632b6a9d534b1b11145cb3885fb89b99d7431c"
+    },
+    {
+      "id": "0427:2.7(a)",
+      "group": "matter",
+      "scorer": "scibench",
+      "prompt_sha256": "c2dd86ce749b5e10e7249de0993e3fa904f9dd9f795f8b8bfbd5d25269dea900"
+    },
+    {
+      "id": "0428:56.1",
+      "group": "matter",
+      "scorer": "scibench",
+      "prompt_sha256": "92c4625fc6c595c12a3f7b119d81baf60aebaba5d430e04d93fef04ed4072b65"
+    },
+    {
+      "id": "0429:5.1(a)",
+      "group": "matter",
+      "scorer": "scibench",
+      "prompt_sha256": "e5af80ac494b16a93da0daf66ab2a67ecf723250a0c2008a8e0d5efbce942bff"
+    },
+    {
+      "id": "0430:57.1",
+      "group": "matter",
+      "scorer": "scibench",
+      "prompt_sha256": "d83af171f8d15c3e2ea88b62e44d7957722ee6e1137cbf3cfa62be18eaf5d310"
+    },
+    {
+      "id": "0431:9.3(a)",
+      "group": "matter",
+      "scorer": "scibench",
+      "prompt_sha256": "56fd94238b5de8c5e0a0c98dfdf28cd0bc28effd765bd9243cfc0e9c717b0145"
+    },
+    {
+      "id": "0432:38.3",
+      "group": "matter",
+      "scorer": "scibench",
+      "prompt_sha256": "e503418efe0c9a5bb8eea405e98797dc17ae3b252103cbb7b187dbcf8e86dfec"
+    },
+    {
+      "id": "0433:40.7(a)",
+      "group": "matter",
+      "scorer": "scibench",
+      "prompt_sha256": "d6775fb93e49b7ed24da3b03c07dd9487cbdbdb83e85207cee475496319b96ca"
+    },
+    {
+      "id": "0434:35.1(a)",
+      "group": "matter",
+      "scorer": "scibench",
+      "prompt_sha256": "90982b165b5a1ef87fd8983678a6a0497ad98bc793c6b160fc9ff89127b23c95"
+    },
+    {
+      "id": "0435:36.6(a)",
+      "group": "matter",
+      "scorer": "scibench",
+      "prompt_sha256": "2bc8217fb52671c03c85c1500887c8c80db3d8e55d241c76cc31b9e54de95f0d"
+    },
+    {
+      "id": "0436:48.2(a)",
+      "group": "matter",
+      "scorer": "scibench",
+      "prompt_sha256": "998f682d8dc2f47b024b5c8e0148903af8e8b61b95a3910a5a0bce6c108b8958"
+    },
+    {
+      "id": "0437:10.1(a)",
+      "group": "matter",
+      "scorer": "scibench",
+      "prompt_sha256": "9574898c844b5b3d3bd163a7edb167a7585c746341e8da801b73d59848a8b356"
+    },
+    {
+      "id": "0438:81.11",
+      "group": "matter",
+      "scorer": "scibench",
+      "prompt_sha256": "5329e1ca491d5d0060988bb1b4d396a45bea1a396121ec0721eb0ca676791cfc"
+    },
+    {
+      "id": "0439:78.6(a)",
+      "group": "matter",
+      "scorer": "scibench",
+      "prompt_sha256": "bfa3a9e7b30b0f7b24bcfe48d32d885fec3926b17fc29beee5a5d422afa05133"
+    },
+    {
+      "id": "0440:73.4(a)",
+      "group": "matter",
+      "scorer": "scibench",
+      "prompt_sha256": "fbcb604a4d567a62f58ca0007b1543e9c13abe18ef71c47c466a988edea710cf"
+    },
+    {
+      "id": "0441:11.5",
+      "group": "matter",
+      "scorer": "scibench",
+      "prompt_sha256": "1af412e70d3a5c095ecd5fc3345843fbb06183a08cd12aeb72267fed0b01da20"
+    },
+    {
+      "id": "0442:4.8(a)",
+      "group": "matter",
+      "scorer": "scibench",
+      "prompt_sha256": "9697701e235dd73b87ee81a5e20bcbe9c9b6ed2e7c40e16c13c59f0730678b3d"
+    },
+    {
+      "id": "0443:34.5",
+      "group": "matter",
+      "scorer": "scibench",
+      "prompt_sha256": "e47c42f19c5059f7fc93354af4ea5207909feb37745394a881f8979684dc89f8"
+    },
+    {
+      "id": "0444:52.4(a)",
+      "group": "matter",
+      "scorer": "scibench",
+      "prompt_sha256": "3d6702818aa28396129072d8725afe724d67a3e7f761e9484da102b28d982b0c"
+    },
+    {
+      "id": "0445:66.1(a)",
+      "group": "matter",
+      "scorer": "scibench",
+      "prompt_sha256": "b23a7a25c1aa2f7fc3b0f07909c24ccb8d3f03f1226209f28883c7626e93d135"
+    },
+    {
+      "id": "0446:77.1(a)",
+      "group": "matter",
+      "scorer": "scibench",
+      "prompt_sha256": "7524a53b99b3f500e5f79b8d51befd7cd4bf2f472245540fb8a0ad331a01527a"
+    },
+    {
+      "id": "0447:78.11(a)",
+      "group": "matter",
+      "scorer": "scibench",
+      "prompt_sha256": "8b46ecf1dea5a4ceb5ce57c7a813198029e6b7f264e56bcb7610ea6190cca624"
+    },
+    {
+      "id": "0448:8.1(a)",
+      "group": "matter",
+      "scorer": "scibench",
+      "prompt_sha256": "0c8b857d4856394cda998c245ad367ee7d39a8061df75b8f7c759040b3922444"
+    },
+    {
+      "id": "0449:50.1",
+      "group": "matter",
+      "scorer": "scibench",
+      "prompt_sha256": "82f9b8974599aab4731ab9791a5c47cc9ef3b05fd10b8a2638dd0f7c3530c6f7"
+    },
+    {
+      "id": "0450:2.1(a)",
+      "group": "matter",
+      "scorer": "scibench",
+      "prompt_sha256": "258219dda485fe43bc1b24370a54bb7a8acf7851848bcd33af997a1a02df7a78"
+    },
+    {
+      "id": "0451:40.3",
+      "group": "matter",
+      "scorer": "scibench",
+      "prompt_sha256": "0f6aa445536f81e683d8ad812d5b802bf17ee7aca7188f23a6b672f89c8a9230"
+    },
+    {
+      "id": "0452:17.2(a)",
+      "group": "matter",
+      "scorer": "scibench",
+      "prompt_sha256": "4f617ad7faea162a968acac0df787493fdf491bfad4ca1e43bcbef6538bee738"
+    },
+    {
+      "id": "0453:78.10(a)",
+      "group": "matter",
+      "scorer": "scibench",
+      "prompt_sha256": "13b158d1f51da6f56e91fadfcffe4136fb757de9eb3790067f7336eed01095db"
+    },
+    {
+      "id": "0454:52.10(a)",
+      "group": "matter",
+      "scorer": "scibench",
+      "prompt_sha256": "c9a9e0fb559c0a6e9a2ea8ec901e979a94efbf2da78b07872f85aaa7a60b9496"
+    },
+    {
+      "id": "0455:57.5",
+      "group": "matter",
+      "scorer": "scibench",
+      "prompt_sha256": "69d50a18d338bf8ec6a12e21c0a3f274c17d41b3fc3eba82e4d159c76e66f3bb"
+    },
+    {
+      "id": "0456:66.1",
+      "group": "matter",
+      "scorer": "scibench",
+      "prompt_sha256": "2ed073fc615abbd2997956898f4cdf64591c9d40556988bc28a3d89f6c20efc0"
+    },
+    {
+      "id": "0457:70.8(a)",
+      "group": "matter",
+      "scorer": "scibench",
+      "prompt_sha256": "fc2f18787eafb8327aa2988ffb75f4d22313e5da2516698c2f2971c5aaf94054"
+    },
+    {
+      "id": "0458:60.3",
+      "group": "matter",
+      "scorer": "scibench",
+      "prompt_sha256": "bc72ce17fdfa0fd317c08a277448941912ccae05c699586a84e3cba755bda9b4"
+    },
+    {
+      "id": "0459:49.1(a)",
+      "group": "matter",
+      "scorer": "scibench",
+      "prompt_sha256": "5d012db15428b1d949959bebb3811a3f8ca8e7d911ba82d877cb2186617ef49d"
+    },
+    {
+      "id": "0460:18.1",
+      "group": "matter",
+      "scorer": "scibench",
+      "prompt_sha256": "7dbb7ef16482ca284a9d26b7158c8b930248165586002c9024e15fc6ca76b168"
+    },
+    {
+      "id": "0461:64.5(a)",
+      "group": "matter",
+      "scorer": "scibench",
+      "prompt_sha256": "d06d89de103f596742fff20a3c5115eddebc42a7883f8c1f4b630c159bcdd6b4"
+    },
+    {
+      "id": "0462:69.9(a)",
+      "group": "matter",
+      "scorer": "scibench",
+      "prompt_sha256": "b08e0c097770ffcfbd1b3cd52d299a1cd6ff03ae5af58ac2ba225993a17cce96"
+    },
+    {
+      "id": "0463:51.4(a)",
+      "group": "matter",
+      "scorer": "scibench",
+      "prompt_sha256": "0610539fa212dd4e176adcc397cc5d14309fc8bc3c215220ff3b1c5b675e049b"
+    },
+    {
+      "id": "0464:36.3(a)",
+      "group": "matter",
+      "scorer": "scibench",
+      "prompt_sha256": "10f46a114d582032c8b1b08dcd9753eb600c0219373c38123f2ebdadc0077203"
+    },
+    {
+      "id": "0465:11.3",
+      "group": "matter",
+      "scorer": "scibench",
+      "prompt_sha256": "1f961f237958b45b6ca07b47412418ea34377a24a59877a4a30d79b392c0686b"
+    },
+    {
+      "id": "0466:4.1",
+      "group": "matter",
+      "scorer": "scibench",
+      "prompt_sha256": "fced9b8637eacfc09b2bb74bf653ef0e1ec83b8fc58a30e90412c426a4a74ab4"
+    },
+    {
+      "id": "0467:36.1",
+      "group": "matter",
+      "scorer": "scibench",
+      "prompt_sha256": "5bd01840140a46d6278b7d286eb06cb0dfb6e88386b009467fe2cdc453d3740e"
+    },
+    {
+      "id": "0468:17.1",
+      "group": "matter",
+      "scorer": "scibench",
+      "prompt_sha256": "29e02bab2e6c5d36e3f75a3a617299add0bcdf529e19514b70f7f0782c224b7d"
+    },
+    {
+      "id": "0469:37.4",
+      "group": "matter",
+      "scorer": "scibench",
+      "prompt_sha256": "fa4d20066fc152413a702cb2cf901a78c87a971f0eaaf45414d4013e99437a59"
+    },
+    {
+      "id": "0470:1.1",
+      "group": "matter",
+      "scorer": "scibench",
+      "prompt_sha256": "30ed09140a70a6039296bf235bf8f2c85a2b53e5de032071d4dace8716825f8f"
+    },
+    {
+      "id": "0471:14.1",
+      "group": "matter",
+      "scorer": "scibench",
+      "prompt_sha256": "98efe97d7c8cf955446d5a57765e03073e7ebe6fddad2e546b3c92814d5f6c20"
+    },
+    {
+      "id": "0472:4.1",
+      "group": "matter",
+      "scorer": "scibench",
+      "prompt_sha256": "68922724b15f713370ee45b1e6f7b9345134aba6b9909e71ff361da2feaefe55"
+    },
+    {
+      "id": "0473:39.2",
+      "group": "matter",
+      "scorer": "scibench",
+      "prompt_sha256": "ab77fe638ab28974a7c370e034b4994b1afe371a6148201421e660cef6b5c25f"
+    },
+    {
+      "id": "0474:17.2",
+      "group": "matter",
+      "scorer": "scibench",
+      "prompt_sha256": "e82aeb07f40e00e630e1db753c77ae56163c37c57abfd882e45c58abd585df71"
+    },
+    {
+      "id": "0475:48.2",
+      "group": "matter",
+      "scorer": "scibench",
+      "prompt_sha256": "6f0058a13e4054f0e8fa77f79b27f9b8c9d519699cbe281c29bc77363764bf8a"
+    },
+    {
+      "id": "0476:13.3",
+      "group": "quan",
+      "scorer": "scibench",
+      "prompt_sha256": "7eb03e40e3f7b7fd4edaa67277adad10141b0ca21589e721e2c839a0fee49320"
+    },
+    {
+      "id": "0477:1.3",
+      "group": "quan",
+      "scorer": "scibench",
+      "prompt_sha256": "81f45ef87202d2a76534eb57e4ee0df4f892499f006c8513979ca97d4073e05a"
+    },
+    {
+      "id": "0478:10.1",
+      "group": "quan",
+      "scorer": "scibench",
+      "prompt_sha256": "92b228922be42535fd133a9774fbc5f10913b1e3941e1a6039344995c7321010"
+    },
+    {
+      "id": "0479:13.5",
+      "group": "quan",
+      "scorer": "scibench",
+      "prompt_sha256": "c0f572b43cec3ca22692537a2cb86e3cb840ccc831ed1494b617de1b97c90ee9"
+    },
+    {
+      "id": "0480:6.22",
+      "group": "quan",
+      "scorer": "scibench",
+      "prompt_sha256": "6f5d650c159a721631496f481b3b823ccf93817a7c71437ef334e2e412701e45"
+    },
+    {
+      "id": "0481:6.29",
+      "group": "quan",
+      "scorer": "scibench",
+      "prompt_sha256": "4461c2fa94354aa8c430cc36c411e27f2ad23e8a34efd5a3bab7abc227df32ee"
+    },
+    {
+      "id": "0482:11.22",
+      "group": "quan",
+      "scorer": "scibench",
+      "prompt_sha256": "9780031fd025af6a083cc37d167fa46b884d1f45ba0c50a679a43e186f2d8c7c"
+    },
+    {
+      "id": "0483:17.9",
+      "group": "quan",
+      "scorer": "scibench",
+      "prompt_sha256": "75b11dba408987494f19666e1e95e867aa4ebdc5ee70a6a5c723b59861c47f03"
+    },
+    {
+      "id": "0484:2.13",
+      "group": "quan",
+      "scorer": "scibench",
+      "prompt_sha256": "4adbf62b35308b63e18e1f3ecdd11ce90d337ba649949537fdc28c64cbb0a3c6"
+    },
+    {
+      "id": "0485:4.42",
+      "group": "quan",
+      "scorer": "scibench",
+      "prompt_sha256": "b6448c36ecfd5d67c359e9cb493fcd379c0bb68a6ced642af0f32da0f50b2cea"
+    },
+    {
+      "id": "0486:1.6",
+      "group": "quan",
+      "scorer": "scibench",
+      "prompt_sha256": "5a73c3ed6d9e111584e5a6a2135e3049f6b7ad00cd7d01e5d907c5710fe89217"
+    },
+    {
+      "id": "0487:10.2",
+      "group": "quan",
+      "scorer": "scibench",
+      "prompt_sha256": "5db0eee9d013159eed1d760b3999e4857281a42101bf99bc1d81e71b2f3a5629"
+    },
+    {
+      "id": "0488:17.29",
+      "group": "quan",
+      "scorer": "scibench",
+      "prompt_sha256": "1d4d68a8b562943534698c806740e13bc2e48686d1f261146485bea42007a4a0"
+    },
+    {
+      "id": "0489:14.35",
+      "group": "quan",
+      "scorer": "scibench",
+      "prompt_sha256": "4ae866de90b6b108cf6c6654755d85859e21f44b4f5a85723021e4b49c5eca66"
+    },
+    {
+      "id": "0490:14.5",
+      "group": "quan",
+      "scorer": "scibench",
+      "prompt_sha256": "c4bad629525600c0ac4c997e1bc3c61e39b1ec0715f8b3d9c97ea342a0f223e3"
+    },
+    {
+      "id": "0491:16.1",
+      "group": "quan",
+      "scorer": "scibench",
+      "prompt_sha256": "fa418cfea4a3abf4b4e2f9c487ca6a5c09457ebc36ac63ba6d76a3b8e96871dd"
+    },
+    {
+      "id": "0492:6.15",
+      "group": "quan",
+      "scorer": "scibench",
+      "prompt_sha256": "c983f2bde67f6d75ea03838b46d4148292bbe1e3941edc87b329fb4939359246"
+    },
+    {
+      "id": "0493:1.13",
+      "group": "quan",
+      "scorer": "scibench",
+      "prompt_sha256": "bb6d1663a01a0aaec3567450d5fb4f034b2b57d2cb5c46369061aaafbb7c5584"
+    },
+    {
+      "id": "0494:6.10",
+      "group": "quan",
+      "scorer": "scibench",
+      "prompt_sha256": "9e09f301f7b297ad93b47bbd9ab3c11e750a69a24e2a81920959ba00520b198d"
+    },
+    {
+      "id": "0495:9.9",
+      "group": "quan",
+      "scorer": "scibench",
+      "prompt_sha256": "01173c574cc8b07497e1db768e1d03f6d51fbcdb3b7501a037c82428a554ab12"
+    },
+    {
+      "id": "0496:3.35",
+      "group": "quan",
+      "scorer": "scibench",
+      "prompt_sha256": "b891c4b35ddef52e51b964920a859382a30592f4fc7be7c1a07a6c83a43fcf21"
+    },
+    {
+      "id": "0497:15.57",
+      "group": "quan",
+      "scorer": "scibench",
+      "prompt_sha256": "4f46405cc11a59e8ee8f2da5a5f217d78ed629d1d74df03b16f7daa6585fb98e"
+    },
+    {
+      "id": "0498:16.3",
+      "group": "quan",
+      "scorer": "scibench",
+      "prompt_sha256": "b06945813b8155c3aa6c5295ea69a6b1eec06c4f96d0dd38a1a87117779ed192"
+    },
+    {
+      "id": "0499:5.8",
+      "group": "quan",
+      "scorer": "scibench",
+      "prompt_sha256": "741611c6ecbcbcd229516b3ae471454264d9b185e761f13f8ced072baaf7a91a"
+    },
+    {
+      "id": "0500:1.31",
+      "group": "quan",
+      "scorer": "scibench",
+      "prompt_sha256": "6fd7d8324e2e74937517ec2a5efe64ba812a6fb4e955fc7e52a82d351aa9f99f"
+    },
+    {
+      "id": "0501:2.13",
+      "group": "quan",
+      "scorer": "scibench",
+      "prompt_sha256": "5958d3e0c9ff5cef63e862d212a878269fd9c6b2b381bc9073e6b09655d86c76"
+    },
+    {
+      "id": "0502:2.11",
+      "group": "quan",
+      "scorer": "scibench",
+      "prompt_sha256": "81bddfe1dd3dfbe848ebf5448432d6393be8bb1681bfbe4d8f039572fe2313da"
+    },
+    {
+      "id": "0503:13.2",
+      "group": "quan",
+      "scorer": "scibench",
+      "prompt_sha256": "5f8a6e8651fdd780b7231e88669838b757ea7540e2287c3e9ec481dbec3f1def"
+    },
+    {
+      "id": "0504:15.39",
+      "group": "quan",
+      "scorer": "scibench",
+      "prompt_sha256": "3f4df49c0d7f3d0dc1a982e6e8991309129accd8851bc0e5beec466560a350bc"
+    },
+    {
+      "id": "0505:10.17",
+      "group": "quan",
+      "scorer": "scibench",
+      "prompt_sha256": "d25436f088e6879f7e1cdd029dd1721db30b8f92db044d0dca50c9176ed2609d"
+    },
+    {
+      "id": "0506:14.29",
+      "group": "quan",
+      "scorer": "scibench",
+      "prompt_sha256": "a096ec5df8757af194aaa7e20e4163c44ee9fb7cd5285ccb41382c082e74b089"
+    },
+    {
+      "id": "0507:2.27",
+      "group": "quan",
+      "scorer": "scibench",
+      "prompt_sha256": "f96f5c86dc7840de96dd607e56df0b8491664d466c84bfa71cd57b0d0d3cc729"
+    },
+    {
+      "id": "0508:7.56",
+      "group": "quan",
+      "scorer": "scibench",
+      "prompt_sha256": "8288c66d57f6c350f33f88e31d68b0327efdc014be06dfebefc13f518d58c015"
+    },
+    {
+      "id": "0509:1.6.1_b",
+      "group": "quan",
+      "scorer": "scibench",
+      "prompt_sha256": "2b9623b471044576ecd1620bdedad6e8af8b208010987243d9fd3dff727bd12e"
+    },
+    {
+      "id": "0510:6.6.1",
+      "group": "quan",
+      "scorer": "scibench",
+      "prompt_sha256": "a3ea56c8f0a4d30cebab434a100727ce2f6f5b515f858d135441eca08a6cca34"
+    },
+    {
+      "id": "0511:6.6.3",
+      "group": "quan",
+      "scorer": "scibench",
+      "prompt_sha256": "c5a1c031badb395ef2eeb0c2b95afefe174148299448a7a725ca2fe43747ec80"
+    },
+    {
+      "id": "0512:1.6.1_a",
+      "group": "quan",
+      "scorer": "scibench",
+      "prompt_sha256": "5ebb6ed52852b8e4e7a9483c553a3fac45ebd422b220e30ad8d4bc526ce4f4e4"
+    },
+    {
+      "id": "0513:2.6",
+      "group": "quan",
+      "scorer": "scibench",
+      "prompt_sha256": "778e0a29736cf9c3de93abae45c5f91e3c2bfdc24addf640deb9080e5d6e2760"
+    },
+    {
+      "id": "0514:5.1",
+      "group": "quan",
+      "scorer": "scibench",
+      "prompt_sha256": "603dd9bad291866e22a6f7586292845a1efe6463514d3a80cef9663c5e3f5263"
+    },
+    {
+      "id": "0515:6.4",
+      "group": "quan",
+      "scorer": "scibench",
+      "prompt_sha256": "0222edb457380f1071cd8f87b0c990c071c30f36d42cf9906f5e238c52d30f4c"
+    },
+    {
+      "id": "0516:4.3",
+      "group": "quan",
+      "scorer": "scibench",
+      "prompt_sha256": "dafc0954325e8537db621c534f7106427f35d76ef29acd7afc604ddad97aca89"
+    },
+    {
+      "id": "0517:5.8-5 (a)",
+      "group": "stat",
+      "scorer": "scibench",
+      "prompt_sha256": "23fa70415f498b283eff8917c5fcc6d0043350ea5543caee6485db7dab4f58fe"
+    },
+    {
+      "id": "0518:5.3-13",
+      "group": "stat",
+      "scorer": "scibench",
+      "prompt_sha256": "30b417184ec83d2c991997bf7d6f2e707bfc7abec02549b00e13e17275f1b474"
+    },
+    {
+      "id": "0519:5.6-13",
+      "group": "stat",
+      "scorer": "scibench",
+      "prompt_sha256": "c47e3546a76469e4816c5af960424f1f968cd9dc1ce498f7aa2cd9e0e0042b7e"
+    },
+    {
+      "id": "0520:5.6-3",
+      "group": "stat",
+      "scorer": "scibench",
+      "prompt_sha256": "efb4da5f6aaa0c086caddc236b0bcdbe36be73d20701fa679b21cbd7d7031464"
+    },
+    {
+      "id": "0521:5.3-9",
+      "group": "stat",
+      "scorer": "scibench",
+      "prompt_sha256": "8f68e7ed8bcf13a9870d2838f6362a70073519699b87ffbd351b03252d341a39"
+    },
+    {
+      "id": "0522:7.4-1",
+      "group": "stat",
+      "scorer": "scibench",
+      "prompt_sha256": "74c87e62f540af106fc0084223947c3e0f71888b37d307f1497261bd67a514cd"
+    },
+    {
+      "id": "0523:5.4-17",
+      "group": "stat",
+      "scorer": "scibench",
+      "prompt_sha256": "6b5606242f70c83c8b608e7c583bf15d44d208af911bdea5ec64af3208815e34"
+    },
+    {
+      "id": "0524:9.6-11",
+      "group": "stat",
+      "scorer": "scibench",
+      "prompt_sha256": "63a6099ae6c2b05ecaa2ea5a328ebea1b3d40a921eb886809952ddd405ead06d"
+    },
+    {
+      "id": "0525:7.3-5",
+      "group": "stat",
+      "scorer": "scibench",
+      "prompt_sha256": "0dc1dd890755d69d187dc3e108462867d4f4dcb718f41f97e1d87a5c9a5de64f"
+    },
+    {
+      "id": "0526:7.4-15",
+      "group": "stat",
+      "scorer": "scibench",
+      "prompt_sha256": "cdae2abe1bb89f0718509024cfb30d4c9ba15cbd5d11eea187e8c1ec320c2e91"
+    },
+    {
+      "id": "0527:7.4-7",
+      "group": "stat",
+      "scorer": "scibench",
+      "prompt_sha256": "8adc0c48de1b0b0d0f22c115168d4d722c33e220980a4040f9dfc696f332bb14"
+    },
+    {
+      "id": "0528:5.5-15 (a)",
+      "group": "stat",
+      "scorer": "scibench",
+      "prompt_sha256": "7d629593940a1750541285731e8f0a6d1d584e9038b53b90e141889524df933c"
+    },
+    {
+      "id": "0529:5.5-1",
+      "group": "stat",
+      "scorer": "scibench",
+      "prompt_sha256": "74258f27c1f0cef8fdd7be46a6506f231b0f2f2bf0e6aecce2c68cefffe419da"
+    },
+    {
+      "id": "0530:5.4-19",
+      "group": "stat",
+      "scorer": "scibench",
+      "prompt_sha256": "dd452b7da138bf6f6aa4aeccfb9955318ac5a598a3045e048fbcb28c590627fd"
+    },
+    {
+      "id": "0531:7.3-9",
+      "group": "stat",
+      "scorer": "scibench",
+      "prompt_sha256": "b6d770d813a2ba548551f1f01ed9a12135d6c964c5f992d3f80e9c2909be63ef"
+    },
+    {
+      "id": "0532:5.6-9",
+      "group": "stat",
+      "scorer": "scibench",
+      "prompt_sha256": "11c6bcb6a4e85fe5f4d4966b160fe0cee3e22e8868caa9eaa109d080ef3d392f"
+    },
+    {
+      "id": "0533:5.8-5",
+      "group": "stat",
+      "scorer": "scibench",
+      "prompt_sha256": "47abb52242043ad884c4932f617522a0926600dc03e258cf92d1ea49f30e34af"
+    },
+    {
+      "id": "0534:7.5-1",
+      "group": "stat",
+      "scorer": "scibench",
+      "prompt_sha256": "7d1526d218502b4caca8cd1d130fc612362ac34c8af978f92cb4fa5883337e6c"
+    },
+    {
+      "id": "0535:5.2-13",
+      "group": "stat",
+      "scorer": "scibench",
+      "prompt_sha256": "4f71d5d6f3fadf434bb9765f48aea3d011b2d3f7a792a385dc584c638af9caf7"
+    },
+    {
+      "id": "0536:5.4-5",
+      "group": "stat",
+      "scorer": "scibench",
+      "prompt_sha256": "b5c10f3792cd80e45c6d556b21d6853b87fe95c5f21bdeef3626eddf40ec7981"
+    },
+    {
+      "id": "0537:5.3-1",
+      "group": "stat",
+      "scorer": "scibench",
+      "prompt_sha256": "bfe85351e125cb956a6b4926e3b9041448b34632ebe2c32d9e10a718f9798939"
+    },
+    {
+      "id": "0538:5.9-1 (a)",
+      "group": "stat",
+      "scorer": "scibench",
+      "prompt_sha256": "b72ec2ad04e7d2515092c47e9362046fb700f2d29e1a5803c2e627995560f811"
+    },
+    {
+      "id": "0539:7.4-11",
+      "group": "stat",
+      "scorer": "scibench",
+      "prompt_sha256": "e274defb2395c94c4661406977d5274eb783336a1bb859a13a2b87dadb83cf42"
+    },
+    {
+      "id": "0540:7.1-3",
+      "group": "stat",
+      "scorer": "scibench",
+      "prompt_sha256": "7e7490b22c0f355a8bd5476acc49f5476ca8f3ccd92a9891d459a941c4ccbe7a"
+    },
+    {
+      "id": "0541:5.5-7",
+      "group": "stat",
+      "scorer": "scibench",
+      "prompt_sha256": "011cb2fe6e986e401332e1799fa19cd9f84bb3cabe26db86f54f8646c4bd9689"
+    },
+    {
+      "id": "0542:5.3-7",
+      "group": "stat",
+      "scorer": "scibench",
+      "prompt_sha256": "60e9d0b4c242c25a1d316c8c020120b07c91404ee2dda8ebefaa85f91bd77848"
+    },
+    {
+      "id": "0543:7.3-3",
+      "group": "stat",
+      "scorer": "scibench",
+      "prompt_sha256": "373dfc8c03e723f2dc270e92bd1c0cb41f958de8fe72228b7671c6b5f0e2b073"
+    },
+    {
+      "id": "0544:6.1-1",
+      "group": "stat",
+      "scorer": "scibench",
+      "prompt_sha256": "25188289d7f714688d59ddc503574c3c39fa0fb511654e628be34a3708a97007"
+    },
+    {
+      "id": "0545:5.5-1 (b)",
+      "group": "stat",
+      "scorer": "scibench",
+      "prompt_sha256": "c51936e9100ed584218f9fc048a1e2464e0a51acded88df7ae2a683777388ee4"
+    },
+    {
+      "id": "0546:5.3-3",
+      "group": "stat",
+      "scorer": "scibench",
+      "prompt_sha256": "06efcbc541b188679f7dcebc86f712d330c7f1975d76e55248efa40a84b35e57"
+    },
+    {
+      "id": "0547:5.8-1 (a)",
+      "group": "stat",
+      "scorer": "scibench",
+      "prompt_sha256": "41c7b1d0dde937df67ae44193b6a952a0c81be02f84182f2b9be97697f1995d5"
+    },
+    {
+      "id": "0548:6.3-5",
+      "group": "stat",
+      "scorer": "scibench",
+      "prompt_sha256": "8c948a14c01876caa2e00dc0d6d7d5ee329c3996218bc0e0a1388b7c7b2f9f0b"
+    },
+    {
+      "id": "0549:5.4-21",
+      "group": "stat",
+      "scorer": "scibench",
+      "prompt_sha256": "e521864da25adc143feae838c1a32c51b1cb22c30dd24c291eff2e888642b8cf"
+    },
+    {
+      "id": "0550:7.4-5",
+      "group": "stat",
+      "scorer": "scibench",
+      "prompt_sha256": "9351d5a80c8c95391c594482a49005a07e2700a7dd1e83909706435f06f880d5"
+    },
+    {
+      "id": "0551:5.2-5",
+      "group": "stat",
+      "scorer": "scibench",
+      "prompt_sha256": "67bb2df5cbd3dcfea71be8f78f77b82a7e5694f1a1634a96abe457a51afd68f3"
+    },
+    {
+      "id": "0552:5.8-5",
+      "group": "stat",
+      "scorer": "scibench",
+      "prompt_sha256": "98fdb84b8741971a1f8081ba2b3f0ea8b61a42563fdaa5c93f3e14e6d3603eb5"
+    },
+    {
+      "id": "0553:5.6-1",
+      "group": "stat",
+      "scorer": "scibench",
+      "prompt_sha256": "fc329eae92270e2c99a49244fe261cad24e4b4bb4eae0fa2e1ecda2f9ac4c015"
+    },
+    {
+      "id": "0554:5.2-9",
+      "group": "stat",
+      "scorer": "scibench",
+      "prompt_sha256": "f910c135908d6bae2d55066fe76c904d611a8dea6a289e1904209a6774f92981"
+    },
+    {
+      "id": "0555:5.3-15",
+      "group": "stat",
+      "scorer": "scibench",
+      "prompt_sha256": "6ea02836a4b13084677cd70c4754856e99bbbc7f9df5de482d1e395a656e0cc4"
+    },
+    {
+      "id": "0556:5.2-11",
+      "group": "stat",
+      "scorer": "scibench",
+      "prompt_sha256": "185203b61801b7f200e28bfc84cdd75de62ff5685d0296bea81f87c56df1683a"
+    },
+    {
+      "id": "0557:5.6-7",
+      "group": "stat",
+      "scorer": "scibench",
+      "prompt_sha256": "6b85febee73ac66e9c36e683bb7602896330f63d638365cfd29e8fa71439a4ba"
+    },
+    {
+      "id": "0558:5.3-19",
+      "group": "stat",
+      "scorer": "scibench",
+      "prompt_sha256": "23b28bf605ac77bf333ec0b98afdb01d111443b3d4941bc6ca13548c5a751f16"
+    },
+    {
+      "id": "0559:5.8-1",
+      "group": "stat",
+      "scorer": "scibench",
+      "prompt_sha256": "3bfc188829fbf96cc4978e07aaf57d1b1fb1baebe3ab5a72a6cef01e7a81c906"
+    },
+    {
+      "id": "0560:5.5-9 (a)",
+      "group": "stat",
+      "scorer": "scibench",
+      "prompt_sha256": "eeca08003d42a76dc959a666538c1385d00d1e597b7c0836ec99fdde43341e86"
+    },
+    {
+      "id": "0561:Problem 1.4.15",
+      "group": "stat",
+      "scorer": "scibench",
+      "prompt_sha256": "bff5e833e7aaa7271132359ef45dae6b9f9a8bcc4628770f9974fcbef820ef6c"
+    },
+    {
+      "id": "0562:Problem 1.4.5",
+      "group": "stat",
+      "scorer": "scibench",
+      "prompt_sha256": "f65d2a9021b8826fc16135a28ff57250a2409ee7634daff63230c90dd52a1091"
+    },
+    {
+      "id": "0563:Problem 1.3.5",
+      "group": "stat",
+      "scorer": "scibench",
+      "prompt_sha256": "ab7341aa8accb9efa5f88b7e8a8507594b852e13666c230bded11e6e6eea751e"
+    },
+    {
+      "id": "0564:Problem 1.1.5",
+      "group": "stat",
+      "scorer": "scibench",
+      "prompt_sha256": "7b0ed713dc2e4e4947039efd586815402023e42ca570566fb1b702531c1d7acc"
+    },
+    {
+      "id": "0565:Problem 1.3.9",
+      "group": "stat",
+      "scorer": "scibench",
+      "prompt_sha256": "963a4fab77a34b366f39a383fde21bf8d961e1b9fc4f338959d13f1e37860904"
+    },
+    {
+      "id": "0566:Problem 1.1.1",
+      "group": "stat",
+      "scorer": "scibench",
+      "prompt_sha256": "c1b4830fac13e62877172efa8ad6d7353e3d6b7164e68e7eb1f09354d218e825"
+    },
+    {
+      "id": "0567:1.5.3",
+      "group": "stat",
+      "scorer": "scibench",
+      "prompt_sha256": "1d1160edfd947122b772600eac6bd9a224b674ba5393644f19d4ddf68ac9be8a"
+    },
+    {
+      "id": "0568:Problem 1.1.9",
+      "group": "stat",
+      "scorer": "scibench",
+      "prompt_sha256": "1df048c0769619a65d1291e5885593074fdda2be61e398d75416d2f0299728d6"
+    },
+    {
+      "id": "0569:Problem 1.4.3",
+      "group": "stat",
+      "scorer": "scibench",
+      "prompt_sha256": "4030eeaf215ef91a61c00a5e4a8c8010b6b190a5ab78bebce570579fd030fe3f"
+    },
+    {
+      "id": "0570:Problem 1.2.5",
+      "group": "stat",
+      "scorer": "scibench",
+      "prompt_sha256": "50e89e73b73dea01ff4836ca0271853336b0773141083aaa982c76cd8a5789c9"
+    },
+    {
+      "id": "0571:Problem 1.2.1",
+      "group": "stat",
+      "scorer": "scibench",
+      "prompt_sha256": "c1c581f87ead6929abdde4b903f2586bb9c9cb1cb292d2e61bf6afc673e9fc48"
+    },
+    {
+      "id": "0572:Problem 1.3.15",
+      "group": "stat",
+      "scorer": "scibench",
+      "prompt_sha256": "22db7eaba204497e1e0d4b4c0e31977dc7231c9029627158147c31692f8ac116"
+    },
+    {
+      "id": "0573:Problem 1.1.1",
+      "group": "stat",
+      "scorer": "scibench",
+      "prompt_sha256": "fc7bdd3da7049ae2069e7d6d29e7881bcb635960659401ca85d5d19155fc57d8"
+    },
+    {
+      "id": "0574:Problem 1.3.13",
+      "group": "stat",
+      "scorer": "scibench",
+      "prompt_sha256": "f23b7f5e2cbf757ffa52d0c22f5bed6900a9467fd17c1c0458428066bf6ec604"
+    },
+    {
+      "id": "0575:Problem 1.1.7",
+      "group": "stat",
+      "scorer": "scibench",
+      "prompt_sha256": "796b0b19a6f9dbaa9516e63601184498e827bdbf0bad30e0fd3c26888a7b0a3e"
+    },
+    {
+      "id": "0576:Problem 1.2.3",
+      "group": "stat",
+      "scorer": "scibench",
+      "prompt_sha256": "e10324bb9c8e50b8bbbb09652551acd9860436e96b0d2d05c5ecae59440ca43d"
+    },
+    {
+      "id": "0577:Problem 1.4.1",
+      "group": "stat",
+      "scorer": "scibench",
+      "prompt_sha256": "72d4edfafe5bccc5d1f19aa0940508c0618639b6902bd78aa4c80c3b50262467"
+    },
+    {
+      "id": "0578:Problem 1.4.9",
+      "group": "stat",
+      "scorer": "scibench",
+      "prompt_sha256": "211b85a22a5747d142c7608e2da4748aaf543b5d522ca688b4e82b38721fbf8d"
+    },
+    {
+      "id": "0579:Problem 1.2.17",
+      "group": "stat",
+      "scorer": "scibench",
+      "prompt_sha256": "21cc27a6914439bd9d05f85a28cfb2a5214bbfbb9153ef448eee213c02a8892a"
+    },
+    {
+      "id": "0580:Problem 1.2.11",
+      "group": "stat",
+      "scorer": "scibench",
+      "prompt_sha256": "c602bbea3feb6784a911c0fc4a6b42f5643d623a17ee4c3351d54825b11e41c4"
+    },
+    {
+      "id": "0581:Problem 1.4.17",
+      "group": "stat",
+      "scorer": "scibench",
+      "prompt_sha256": "5e3842221be2dd912f67776ceec23f3accc59551c3870635c361ef9d116d2ab7"
+    },
+    {
+      "id": "0582:Problem 1.2.9",
+      "group": "stat",
+      "scorer": "scibench",
+      "prompt_sha256": "f9914bc54c32536e773d013ef8721a59167ef6e752eed169f815f0d620886ca6"
+    },
+    {
+      "id": "0583:Problem 1.1.3",
+      "group": "stat",
+      "scorer": "scibench",
+      "prompt_sha256": "6d2cf167e107df9dca97356e4da5d0e59d356d30e2582454d5a7d68f30e722ea"
+    },
+    {
+      "id": "0584:Problem 1.3.7",
+      "group": "stat",
+      "scorer": "scibench",
+      "prompt_sha256": "a98d6173c1a68a9a749b021d8e61123a0a2aedb8143aca3948c73b8a3413be8d"
+    },
+    {
+      "id": "0585:Problem 1.5.1",
+      "group": "stat",
+      "scorer": "scibench",
+      "prompt_sha256": "98c75c7777f5b99a3b5eef6f154d28a5bf1b09c787750ca3b06092905cef2ec8"
+    },
+    {
+      "id": "0586:Problem 1.1.13",
+      "group": "stat",
+      "scorer": "scibench",
+      "prompt_sha256": "d75070e9be4823a7209a0bd2e027ed57316315143eaea6b513c6c4e1e4bcb648"
+    },
+    {
+      "id": "0587:Problem 1.2.7",
+      "group": "stat",
+      "scorer": "scibench",
+      "prompt_sha256": "9080f98c069e9bc3b8adf0500e39cba8a0671945d0920c5fe6f0a95fef6ae1bd"
+    },
+    {
+      "id": "0588:Problem 1.4.19",
+      "group": "stat",
+      "scorer": "scibench",
+      "prompt_sha256": "5c52fbf725eef688e476b441e564a6caf578a3c48afacb9c0aa740f321f0ad2b"
+    },
+    {
+      "id": "0589:Example 1.3.11",
+      "group": "stat",
+      "scorer": "scibench",
+      "prompt_sha256": "ba99c90349d1506b029cad6b9aa8844de35e41534042ea5d898a745276e113e1"
+    },
+    {
+      "id": "0590:Example 1.2.10",
+      "group": "stat",
+      "scorer": "scibench",
+      "prompt_sha256": "0ac4abed6e380157bb1337a871826a5e27e16a022b3748edea548c0034720969"
+    },
+    {
+      "id": "0591:Example 1.2.5",
+      "group": "stat",
+      "scorer": "scibench",
+      "prompt_sha256": "71a91fb76fd21e57c07ee396cf66d366a8674a4180c842a43b794d36aa0eab21"
+    },
+    {
+      "id": "0592:Example 1.3.5",
+      "group": "stat",
+      "scorer": "scibench",
+      "prompt_sha256": "72d946661b9e610a828935911c8fe6b7dfd24195ea90c6fd445d051b07d1293c"
+    },
+    {
+      "id": "0593:Example 1.2.8",
+      "group": "stat",
+      "scorer": "scibench",
+      "prompt_sha256": "c93ec13ee65e47b1406b1d69ef8ad34006d63f70bef5321509f5cf0c0e6941d5"
+    },
+    {
+      "id": "0594:Example 1.3.6",
+      "group": "stat",
+      "scorer": "scibench",
+      "prompt_sha256": "6e9a93c48c0c5b7aa30796724fdcd45edb8ca3ddeab0987106a7db4c8bdf5e91"
+    },
+    {
+      "id": "0595:Example 1.3.7",
+      "group": "stat",
+      "scorer": "scibench",
+      "prompt_sha256": "0db2f15a2358e316e66e712b3616d30e9c1dd46e7abd23d116ff158218142468"
+    },
+    {
+      "id": "0596:Example 1.2.11",
+      "group": "stat",
+      "scorer": "scibench",
+      "prompt_sha256": "639f27addf642f0c301360bf3109986f8a426de0a365647c08228f60b462cfb9"
+    },
+    {
+      "id": "0597:Example 1.2.13",
+      "group": "stat",
+      "scorer": "scibench",
+      "prompt_sha256": "ff763fe657051671ed3aa432e774280347e6a8c702529b65d1185ae00f39df7a"
+    },
+    {
+      "id": "0598:Example 1.3.2",
+      "group": "stat",
+      "scorer": "scibench",
+      "prompt_sha256": "9234ded6677cec5bedab95c90902302156d383d99fc80f0f877e33d47fcea6fa"
+    },
+    {
+      "id": "0599:Example 1.2.9",
+      "group": "stat",
+      "scorer": "scibench",
+      "prompt_sha256": "c38349b7cd794050c8a589c2fb8a3a92295ba381a5e5ccc6d16510d038d0f6fa"
+    },
+    {
+      "id": "0600:Example 1.2.2",
+      "group": "stat",
+      "scorer": "scibench",
+      "prompt_sha256": "b0e695be32fe03891c7562baf66c1cb3a6e1f81304bcf3dde518cfff31254a80"
+    },
+    {
+      "id": "0601:Example 1.4.5",
+      "group": "stat",
+      "scorer": "scibench",
+      "prompt_sha256": "6b2f73f0e45ed3cc0f83e63980d697388debe345c41edef0106403bd4357c443"
+    },
+    {
+      "id": "0602:Example 1.3.3",
+      "group": "stat",
+      "scorer": "scibench",
+      "prompt_sha256": "c98a6ded28dcfff64d3c7a9306eaa1c71b235524f29224cd7a4622513611c461"
+    },
+    {
+      "id": "0603:Example 1.2.12",
+      "group": "stat",
+      "scorer": "scibench",
+      "prompt_sha256": "ad970a8d9d92a0ef533090dcdeb5819f5c68e0dfa594494b7f7f504da0787423"
+    },
+    {
+      "id": "0604:Example 1.2.14",
+      "group": "stat",
+      "scorer": "scibench",
+      "prompt_sha256": "376d6ad906dd8c10329002aed9238fd244d187d01904ff2d44faee58412b7eb5"
+    },
+    {
+      "id": "0605:Example 1.1.5",
+      "group": "stat",
+      "scorer": "scibench",
+      "prompt_sha256": "88b2bef89021e2db9929cd20557f55a462489e25cf64312ede7b0a7a4111f08f"
+    },
+    {
+      "id": "0606:Example 1.3.10",
+      "group": "stat",
+      "scorer": "scibench",
+      "prompt_sha256": "2974dc0b08eb62f44545d46ba4adf03a0ff6b8ca2eaef5a9b0f6def6fc88aeea"
+    },
+    {
+      "id": "0607:Example 1.1.4",
+      "group": "stat",
+      "scorer": "scibench",
+      "prompt_sha256": "be808d15184447cc8409f6a68eaa7409a592ed695fbe52f0fa149e1dae91f3ae"
+    },
+    {
+      "id": "0608:Example 1.2.4",
+      "group": "stat",
+      "scorer": "scibench",
+      "prompt_sha256": "9b2b2dd3268d09e81670609685df66ec746db962bd2cf2809f18f6afd23a45d2"
+    },
+    {
+      "id": "0609:11.9",
+      "group": "thermo",
+      "scorer": "scibench",
+      "prompt_sha256": "257b09637578ad9a4dbc743ed0e1759ccf344a3c3ab8c02d0c43dcfe52c7bff1"
+    },
+    {
+      "id": "0610:6.37",
+      "group": "thermo",
+      "scorer": "scibench",
+      "prompt_sha256": "22a867d9ffea87636b9fdbde1490b6c4d2d25f98c3b32e82dcd0158947087a9e"
+    },
+    {
+      "id": "0611:1.1",
+      "group": "thermo",
+      "scorer": "scibench",
+      "prompt_sha256": "a88e879bc1241dba347c9113001264f5ad21cb0f75ecb33685169bb8aa1dab48"
+    },
+    {
+      "id": "0612:19.46",
+      "group": "thermo",
+      "scorer": "scibench",
+      "prompt_sha256": "b81fa8d4c6617a2f14a1d3d2c67962b5f51bf9e2d65edcf61cca18434627dad5"
+    },
+    {
+      "id": "0613:5.4",
+      "group": "thermo",
+      "scorer": "scibench",
+      "prompt_sha256": "b4091e0bda04bc0831fc918995cd0e502c7b27674899146e4c9d64b2faf33358"
+    },
+    {
+      "id": "0614:8.14",
+      "group": "thermo",
+      "scorer": "scibench",
+      "prompt_sha256": "088a4844c94d992ddc34bc3c8ec2e70a9616dd72b27cd15f9d0e9c0108291936"
+    },
+    {
+      "id": "0615:15.22",
+      "group": "thermo",
+      "scorer": "scibench",
+      "prompt_sha256": "662afea564455505b82fd5836b0fcbe4b0bcf7c10b1c0c481c8cde36c91ed544"
+    },
+    {
+      "id": "0616:17.1",
+      "group": "thermo",
+      "scorer": "scibench",
+      "prompt_sha256": "b75f3c61dcc57ab4d903b84d71a22d4e87e5f9dc90c232965873de47d1a9523b"
+    },
+    {
+      "id": "0617:4.15",
+      "group": "thermo",
+      "scorer": "scibench",
+      "prompt_sha256": "7242df6bc784ab4a1593859f2eaf494b97417d1f738e7648a0c8cfeac1b66d84"
+    },
+    {
+      "id": "0618:18.37",
+      "group": "thermo",
+      "scorer": "scibench",
+      "prompt_sha256": "bef36be84f6da78ddefb2e1e42eaa16e1b1836d4e26b3e051d8ff0ce4213c051"
+    },
+    {
+      "id": "0619:17.21",
+      "group": "thermo",
+      "scorer": "scibench",
+      "prompt_sha256": "93e82d85a4b33928dcc905f3e8eccf4e94d7228dfe341e5cc13d63ef29db65bf"
+    },
+    {
+      "id": "0620:10.23",
+      "group": "thermo",
+      "scorer": "scibench",
+      "prompt_sha256": "fbe0ad27626ed4548d554cc98d114ddc927ab8708c9ced40ae658f82657d4e31"
+    },
+    {
+      "id": "0621:2.13",
+      "group": "thermo",
+      "scorer": "scibench",
+      "prompt_sha256": "238bd61c4000fca9b8ef588d7dc0f6e2ba59e895323b58b5a7d269e1c313e392"
+    },
+    {
+      "id": "0622:15.4",
+      "group": "thermo",
+      "scorer": "scibench",
+      "prompt_sha256": "701829732a214e048db19894126a282fd87c1acafd5761c03ae4f8b45c76cccf"
+    },
+    {
+      "id": "0623:2.10",
+      "group": "thermo",
+      "scorer": "scibench",
+      "prompt_sha256": "c7ee677c4f2970527e11db0e254771f6f1269f2a99220f92a2a29f22e5bf21ba"
+    },
+    {
+      "id": "0624:1.5",
+      "group": "thermo",
+      "scorer": "scibench",
+      "prompt_sha256": "3cd8a110024ccb131bbdd1798bb7210a3d8eb89f34f0526d97c56d8ba7988ec0"
+    },
+    {
+      "id": "0625:1.6",
+      "group": "thermo",
+      "scorer": "scibench",
+      "prompt_sha256": "8d79df630508419b2ef7f8a2f162647b71def9c57c0e500ba89db5971465e5ff"
+    },
+    {
+      "id": "0626:13.15",
+      "group": "thermo",
+      "scorer": "scibench",
+      "prompt_sha256": "ea7f44a19a14b1233cccb0cd0c0e0be63325cf21f146d3d23fd5476dc61eb753"
+    },
+    {
+      "id": "0627:5.14",
+      "group": "thermo",
+      "scorer": "scibench",
+      "prompt_sha256": "46af0109d66a4896963e661b7ae99d5be693f3bd65e071aad717e8c09c6d99bd"
+    },
+    {
+      "id": "0628:17.15",
+      "group": "thermo",
+      "scorer": "scibench",
+      "prompt_sha256": "c87a585dd5153873a4f8ff4a33a7919b867197670639e9cdda82026c9a1a2bb6"
+    },
+    {
+      "id": "0629:18.39",
+      "group": "thermo",
+      "scorer": "scibench",
+      "prompt_sha256": "6241bfb29bc1832ec1183b5314fd526b82eb740159469a7443417f9d0f415b2e"
+    },
+    {
+      "id": "0630:8.13",
+      "group": "thermo",
+      "scorer": "scibench",
+      "prompt_sha256": "3acdd83e06aa2b5fef6035e75be3913a611ea423b6837ebd8af7019367d0a318"
+    },
+    {
+      "id": "0631:14.6",
+      "group": "thermo",
+      "scorer": "scibench",
+      "prompt_sha256": "213bae8161d6408401b7fb89382f583a2a602d99655a9afc652487bb63cb364c"
+    },
+    {
+      "id": "0632:15.47",
+      "group": "thermo",
+      "scorer": "scibench",
+      "prompt_sha256": "f8d48bbf9ad434219d45d16ff3bd311bbda40454c9d40b47dc05d3ef7e2873be"
+    },
+    {
+      "id": "0633:8.39",
+      "group": "thermo",
+      "scorer": "scibench",
+      "prompt_sha256": "96c50851e304b98f3d6786e8cba635bfd18fd146079130f771eee22f84d23c64"
+    },
+    {
+      "id": "0634:17.2",
+      "group": "thermo",
+      "scorer": "scibench",
+      "prompt_sha256": "086716d79b69381f17c98fea53471138dfabb35a97fbf4e63733cca9a1693ef5"
+    },
+    {
+      "id": "0635:1.8",
+      "group": "thermo",
+      "scorer": "scibench",
+      "prompt_sha256": "0d8e156d1e07f431f42a60e6920c98a18597a47254d212272cc3d31bb9a64913"
+    },
+    {
+      "id": "0636:8.7",
+      "group": "thermo",
+      "scorer": "scibench",
+      "prompt_sha256": "ae5e5e7365f04ad4f51f9f2be1e86059f119fb9c2913cd5ccc4b6df68a2fb184"
+    },
+    {
+      "id": "0637:3.6",
+      "group": "thermo",
+      "scorer": "scibench",
+      "prompt_sha256": "c4186288c00ffd3310ffbd9c7233052d35de0ed50ac123d3efcbdad30a1ca3d3"
+    },
+    {
+      "id": "0638:12.32",
+      "group": "thermo",
+      "scorer": "scibench",
+      "prompt_sha256": "a8c65a15e05d48edc769103c2227560fa71b8fec968937cabf3baccee51cea3e"
+    },
+    {
+      "id": "0639:4.33",
+      "group": "thermo",
+      "scorer": "scibench",
+      "prompt_sha256": "1ad3f484b3102da0daab2d3d823e525656fe213c8ccf225ae8f3b6ce8f691fff"
+    },
+    {
+      "id": "0640:9.8",
+      "group": "thermo",
+      "scorer": "scibench",
+      "prompt_sha256": "62eb4e52adbfcd4526c7550410f459bf588959503c23017933b73a3d3890f04b"
+    },
+    {
+      "id": "0641:15.45",
+      "group": "thermo",
+      "scorer": "scibench",
+      "prompt_sha256": "a4a9bb220c8878f6497c29d4d7c373fc01383ab0d37adfc301ca0b007a6fc1ec"
+    },
+    {
+      "id": "0642:6.12",
+      "group": "thermo",
+      "scorer": "scibench",
+      "prompt_sha256": "af5f7ed5c1720dc0f50599e9cff53d35d20d9f22138b31c40924fcc865f24b86"
+    },
+    {
+      "id": "0643:10.6",
+      "group": "thermo",
+      "scorer": "scibench",
+      "prompt_sha256": "3b13c7e4e4508ea7481c8adceb84c1722608d55ae1d7f58d8ccd406a84c0e470"
+    },
+    {
+      "id": "0644:8.43",
+      "group": "thermo",
+      "scorer": "scibench",
+      "prompt_sha256": "0c04901bbe84f30cc104da03467e659b24ec648ddcc6b19db5ae67add42494d3"
+    },
+    {
+      "id": "0645:9.22",
+      "group": "thermo",
+      "scorer": "scibench",
+      "prompt_sha256": "6772200182dbda16b73ef8c50570a59b58078eba1351928136220d9c1b3624c0"
+    },
+    {
+      "id": "0646:16.15",
+      "group": "thermo",
+      "scorer": "scibench",
+      "prompt_sha256": "c11790cb2bf6052f0eb4a3348d2a2039194ef3f891400b3046734d771650c154"
+    },
+    {
+      "id": "0647:1.3",
+      "group": "thermo",
+      "scorer": "scibench",
+      "prompt_sha256": "e3089b80a164df9d593e3fdceacf6acc35db37815b613a4dfd9137361e6b88da"
+    },
+    {
+      "id": "0648:8.25",
+      "group": "thermo",
+      "scorer": "scibench",
+      "prompt_sha256": "9b26a7547a3408863e32ea966432a1140bedfe2332fc4922d85a432179b36729"
+    },
+    {
+      "id": "0649:9.24",
+      "group": "thermo",
+      "scorer": "scibench",
+      "prompt_sha256": "1f3245dbd1d5a43da42beb9f6bae649506407aea3c3ea4bdb07aa2fc322333ea"
+    },
+    {
+      "id": "0650:5.42",
+      "group": "thermo",
+      "scorer": "scibench",
+      "prompt_sha256": "ae677782cf1c077a1b2983917477eb8397a13f320ba32be8ac9e40854c0d005e"
+    },
+    {
+      "id": "0651:2.4",
+      "group": "thermo",
+      "scorer": "scibench",
+      "prompt_sha256": "825f9b76a5748f7a56f2cf7b2bd876c0f051555560c5798517080d4890c48c3e"
+    },
+    {
+      "id": "0652:6.30",
+      "group": "thermo",
+      "scorer": "scibench",
+      "prompt_sha256": "6d44757ab06083c3d0bd2b84a0e5776b35839d2e7d9b7ab5c0ea740ea3a4e0f8"
+    },
+    {
+      "id": "0653:6.20",
+      "group": "thermo",
+      "scorer": "scibench",
+      "prompt_sha256": "567d506f1f87ad8f4635089907c445574eb3eba706cce1e794c2b71e98e8ebac"
+    },
+    {
+      "id": "0654:16.30",
+      "group": "thermo",
+      "scorer": "scibench",
+      "prompt_sha256": "3fda9159d4d87e5ed62ca6434076a4e2eafc439e53bb0aed1bb1410a4315c450"
+    },
+    {
+      "id": "0655:9.9",
+      "group": "thermo",
+      "scorer": "scibench",
+      "prompt_sha256": "55c14a596fbc6a9221ad52b00bdd825fffd17c4b8818ef176167f1b0c6b82eb8"
+    },
+    {
+      "id": "0656:9.7",
+      "group": "thermo",
+      "scorer": "scibench",
+      "prompt_sha256": "ac87a9d61e33aaaa5d2011e8a6d8128754a8b5ae886524e99eadc5eddbfdf054"
+    },
+    {
+      "id": "0657:7.4",
+      "group": "thermo",
+      "scorer": "scibench",
+      "prompt_sha256": "00fcf56802d8d2f381d3484d723b38a32d9f0c1703ec266f5eabb2b86f0398b8"
+    },
+    {
+      "id": "0658:5.33",
+      "group": "thermo",
+      "scorer": "scibench",
+      "prompt_sha256": "492b2955d20feeec33dfe90186f92292f9652bad361dd00e912f49d67a972164"
+    },
+    {
+      "id": "0659:4.34",
+      "group": "thermo",
+      "scorer": "scibench",
+      "prompt_sha256": "aa6aa0144ae3db098ea97e0587fe67155fb11e1a364b6a399113f9d963f508f7"
+    },
+    {
+      "id": "0660:18.14",
+      "group": "thermo",
+      "scorer": "scibench",
+      "prompt_sha256": "cd759d055aa904b2eb876e81033ed31f1600d6c28a19838fd8e5940afb88d623"
+    },
+    {
+      "id": "0661:10.13",
+      "group": "thermo",
+      "scorer": "scibench",
+      "prompt_sha256": "9ab6d8a3fdda9338fdfa5db7b985cac6c3c16e4b4e322a849b6d9cd8f17bb667"
+    },
+    {
+      "id": "0662:5.17",
+      "group": "thermo",
+      "scorer": "scibench",
+      "prompt_sha256": "68a8e286b75d41e6376b117ea915b2bfd1e5725b75d132037eb9cc0e0e6c1f4e"
+    },
+    {
+      "id": "0663:14.16",
+      "group": "thermo",
+      "scorer": "scibench",
+      "prompt_sha256": "f0f50d6a3f0860834e11a3ec3fbbfad74697a2daf87a3c1d7ba7f3743dc95393"
+    },
+    {
+      "id": "0664:15.2",
+      "group": "thermo",
+      "scorer": "scibench",
+      "prompt_sha256": "e12c7aa0aaebd6a979a897722ad2266462acf59a161e914047e97b280cc2eae9"
+    },
+    {
+      "id": "0665:6.10",
+      "group": "thermo",
+      "scorer": "scibench",
+      "prompt_sha256": "fecb6420e4d31470c8c52e1e34eeca11c667d50c6614039c08ec5f087d8d2a16"
+    },
+    {
+      "id": "0666:2.5",
+      "group": "thermo",
+      "scorer": "scibench",
+      "prompt_sha256": "a3ed1743270402e096dfb46b33d83fe86cc149e023c98f4f70abacf754f4dc04"
+    },
+    {
+      "id": "0667:13.22",
+      "group": "thermo",
+      "scorer": "scibench",
+      "prompt_sha256": "79bef0921a1eaacb1ebfccec9ff7dd293f67cea1b7a106b2a884bb3e0135ede0"
+    },
+    {
+      "id": "0668:5.5",
+      "group": "thermo",
+      "scorer": "scibench",
+      "prompt_sha256": "c6c963b3e92a59afb52f5ac92af8614289215091ac008ef9120f24d628abdf73"
+    },
+    {
+      "id": "0669:3.5",
+      "group": "thermo",
+      "scorer": "scibench",
+      "prompt_sha256": "03d10323e028b0005f92093b2e0fdb94759f658a3fd111e19c38694445d96b52"
+    },
+    {
+      "id": "0670:4.4",
+      "group": "thermo",
+      "scorer": "scibench",
+      "prompt_sha256": "2ce0319c019d3998a0c057134206a9fed4178ecfd166ccbc21d149dd86209ff2"
+    },
+    {
+      "id": "0671:13.27",
+      "group": "thermo",
+      "scorer": "scibench",
+      "prompt_sha256": "9b8a2d0097333dfcde8353fe5953d173188642e40dd343b216d08f2b23b70254"
+    },
+    {
+      "id": "0672:14.5",
+      "group": "thermo",
+      "scorer": "scibench",
+      "prompt_sha256": "30fded75a521cb01ce092793782093bffb6c43e165a97b4dc20fa65384674b0f"
+    },
+    {
+      "id": "0673:11.25",
+      "group": "thermo",
+      "scorer": "scibench",
+      "prompt_sha256": "f2ac006f6f2ac4753634b50a744493e39c430c4fb911257fd5162cd77debd56e"
+    },
+    {
+      "id": "0674:9.5",
+      "group": "thermo",
+      "scorer": "scibench",
+      "prompt_sha256": "dc1da6b6ecd1094a9fcc05979dee38875b91238c63bbfaf6d97a1af560d0ac41"
+    },
+    {
+      "id": "0675:5.6",
+      "group": "thermo",
+      "scorer": "scibench",
+      "prompt_sha256": "160b4ac38cbcb04f8f402fe7c97b9c0e07846e8e715da02996c441defaa21b15"
+    },
+    {
+      "id": "0676:15.2",
+      "group": "thermo",
+      "scorer": "scibench",
+      "prompt_sha256": "88722e65a8565c893bfc1d990b2e347431b1afcde064a2fc40c226e40d240e6b"
+    },
+    {
+      "id": "0677:17.9",
+      "group": "thermo",
+      "scorer": "scibench",
+      "prompt_sha256": "c1ec0be6952bc48571ac89248f55b064161775196a198d4990831721bba52df6"
+    },
+    {
+      "id": "0678:15.5",
+      "group": "thermo",
+      "scorer": "scibench",
+      "prompt_sha256": "0befb29b4e398f20916e23b45c6ca269fcf011997626f8ccf5e66941791b0a81"
+    },
+    {
+      "id": "0679:18.4",
+      "group": "thermo",
+      "scorer": "scibench",
+      "prompt_sha256": "dd15a29a79ad426707bc114dcc87844c20ebcd114587cf815356e24b0b4330bb"
+    },
+    {
+      "id": "0680:18.4",
+      "group": "thermo",
+      "scorer": "scibench",
+      "prompt_sha256": "dd15a29a79ad426707bc114dcc87844c20ebcd114587cf815356e24b0b4330bb"
+    },
+    {
+      "id": "0681:17.1",
+      "group": "thermo",
+      "scorer": "scibench",
+      "prompt_sha256": "c1aba3d50939957f2479a50d9ac1fd9a85bd850fb69804d117768fe09ce15dbf"
+    },
+    {
+      "id": "0682:17.7",
+      "group": "thermo",
+      "scorer": "scibench",
+      "prompt_sha256": "a51272f7bdde9349f96fb7a7195af6e77fbdf63cfd1cc4f2c5e2a95c3a08691f"
+    },
+    {
+      "id": "0683:13.5",
+      "group": "thermo",
+      "scorer": "scibench",
+      "prompt_sha256": "d621a2019588e8795d1c303682fe177a5a96e8438040c336d7c983169ccdccba"
+    },
+    {
+      "id": "0684:6.4",
+      "group": "thermo",
+      "scorer": "scibench",
+      "prompt_sha256": "3ffce26f50a46901faa4c0e266e293b53e4efde0a409deb3672651155a54d25b"
+    },
+    {
+      "id": "0685:19.6",
+      "group": "thermo",
+      "scorer": "scibench",
+      "prompt_sha256": "5b8543e79c8c0d952dac7506ae9c023047626783fe03d8aaa50d16f4cafff712"
+    },
+    {
+      "id": "0686:5.5",
+      "group": "thermo",
+      "scorer": "scibench",
+      "prompt_sha256": "be0d7eff77d0980fdf907b514cca1b4219045156e97030ba7422ef6f50fb0587"
+    },
+    {
+      "id": "0687:5.4",
+      "group": "thermo",
+      "scorer": "scibench",
+      "prompt_sha256": "0162c09316a85d799db9f5316dff862509cc44eac28b1ba18d40dc399a3c84be"
+    },
+    {
+      "id": "0688:11.3",
+      "group": "thermo",
+      "scorer": "scibench",
+      "prompt_sha256": "5b1c6dbf348b88338992bbc90eade5648086f53db75b990658aa9cb7143ce549"
+    },
+    {
+      "id": "0689:6.13",
+      "group": "thermo",
+      "scorer": "scibench",
+      "prompt_sha256": "a6b610b166f2ea1bd30721e73016baa29630ea3cb1702370c2bb85e48c1ffe42"
+    },
+    {
+      "id": "0690:12.8",
+      "group": "thermo",
+      "scorer": "scibench",
+      "prompt_sha256": "3ebad2c8dc8fa9b439f2a65609c021137d3300c447544d22d37f0dbf7428d715"
+    },
+    {
+      "id": "0691:14.4",
+      "group": "thermo",
+      "scorer": "scibench",
+      "prompt_sha256": "2f3a8b066fbc87e44928461e4f948c8f3f0f0e23b7d645947579ae0b13db3215"
+    }
+  ]
+}

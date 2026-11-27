@@ -1,0 +1,188 @@
+{
+  "dataset": "brumo25",
+  "repository": "MathArena/brumo_2025",
+  "revision": "6de9bc0987f5710c6376ee980e1483dbeb55cfda",
+  "n_prompts": 30,
+  "records": [
+    {
+      "id": "1",
+      "group": "Geometry",
+      "scorer": "math",
+      "prompt_sha256": "2e50614a9c9f0ca231a5679f4bcc43cd5b666ba0f01430c943956aad04b29aa3"
+    },
+    {
+      "id": "2",
+      "group": "Algebra",
+      "scorer": "math",
+      "prompt_sha256": "0b171712ec9b90803c863e7aa064b575e4be9bf8a2034e43a785fe8858989b5d"
+    },
+    {
+      "id": "3",
+      "group": "Geometry",
+      "scorer": "math",
+      "prompt_sha256": "ff8aef699427264c0c40bc6e36f40a018733e88b640d4423f484330d5ba2398d"
+    },
+    {
+      "id": "4",
+      "group": "Algebra",
+      "scorer": "math",
+      "prompt_sha256": "11e30dc3dd4148e1ae6bc1ff872743527badf18c53da71d90432c379b0d0e74f"
+    },
+    {
+      "id": "5",
+      "group": "Combinatorics",
+      "scorer": "math",
+      "prompt_sha256": "d4ac69212a129d03669ebe25141a018de4092642a899e1aa339b200160e66192"
+    },
+    {
+      "id": "6",
+      "group": "Combinatorics",
+      "scorer": "math",
+      "prompt_sha256": "f8449b0a2be60f55f6e81b9cad21399879c348e77252b7e3d1f02057fa0e354d"
+    },
+    {
+      "id": "7",
+      "group": "Combinatorics",
+      "scorer": "math",
+      "prompt_sha256": "01356db932829c9b510933408d650efd5e7f19324290d82af3e028865f3b38ff"
+    },
+    {
+      "id": "8",
+      "group": "Number Theory",
+      "scorer": "math",
+      "prompt_sha256": "c5d7f20626d22095d6b0e6dd78601494cd0d274559fa511d11f515b4506fe85f"
+    },
+    {
+      "id": "9",
+      "group": "Number Theory",
+      "scorer": "math",
+      "prompt_sha256": "02ecbaeb96d6d2cd6a724bf753a19455207ba1981332bff96c4a0f04e828cc58"
+    },
+    {
+      "id": "10",
+      "group": "Combinatorics",
+      "scorer": "math",
+      "prompt_sha256": "f8c02cb3d09d4760eae6382dee6ed1e1df42fad5f83df54aca34f69447eeceb1"
+    },
+    {
+      "id": "11",
+      "group": "Geometry",
+      "scorer": "math",
+      "prompt_sha256": "c97042572268b0f8bf698476d1b4b94c8b717cb5f75181349a7299341e12ad24"
+    },
+    {
+      "id": "12",
+      "group": "Combinatorics",
+      "scorer": "math",
+      "prompt_sha256": "78fbb6aa59379c2751e5fb19a3a27500bd3f92711b6eb41f04179d10dfc7def6"
+    },
+    {
+      "id": "13",
+      "group": "Geometry",
+      "scorer": "math",
+      "prompt_sha256": "e0aef49ba2cbb5d382831466fc09f4a692d1513f1fa233337b3b309f38202233"
+    },
+    {
+      "id": "14",
+      "group": "Algebra",
+      "scorer": "math",
+      "prompt_sha256": "49bd2edf1841c26813764128e7f89b9dc59b4e574d26e7830827c6d1c676b945"
+    },
+    {
+      "id": "15",
+      "group": "Algebra",
+      "scorer": "math",
+      "prompt_sha256": "5b5b060ad9c2d8cd40c2f575510bdc1197d893bb05eb539161c9a99f7448f9ba"
+    },
+    {
+      "id": "16",
+      "group": "Number Theory",
+      "scorer": "math",
+      "prompt_sha256": "d1d996e34b093f64a14466883c95907d7b7bdde89289a33d637c824b99961830"
+    },
+    {
+      "id": "17",
+      "group": "Geometry",
+      "scorer": "math",
+      "prompt_sha256": "007c6517ecce974fcfc8ef858ffc8c2ca8ffe29dc739d065da2d2461a0a14004"
+    },
+    {
+      "id": "18",
+      "group": "Combinatorics",
+      "scorer": "math",
+      "prompt_sha256": "ebff7d5b5781993e5ed00b6350f5b6e83e345da64c0d8a83658ae4396d05b2e4"
+    },
+    {
+      "id": "19",
+      "group": "Algebra",
+      "scorer": "math",
+      "prompt_sha256": "1c6920d5f908f475f408529239028a3ad5f4229ede47bbd4121e0096162046ca"
+    },
+    {
+      "id": "20",
+      "group": "Combinatorics",
+      "scorer": "math",
+      "prompt_sha256": "72a929ebcb531595c74f09d680ae78c45ea96a842cc554fe4e8e8deac0fc074c"
+    },
+    {
+      "id": "21",
+      "group": "Combinatorics",
+      "scorer": "math",
+      "prompt_sha256": "28b20bf184a6f3890ae2cab88c7469947cebf669121ed38200eab8ab483489ea"
+    },
+    {
+      "id": "22",
+      "group": "Combinatorics",
+      "scorer": "math",
+      "prompt_sha256": "43a6e77e319d51f373aeb341f7753267d0461903dae6d20d40cbe12ce98ee13d"
+    },
+    {
+      "id": "23",
+      "group": "Algebra",
+      "scorer": "math",
+      "prompt_sha256": "9aa1328822fed4da3bc1904a82b70f39582ec645b7f7f426d0ad0c61ee18cd1d"
+    },
+    {
+      "id": "24",
+      "group": "Number Theory",
+      "scorer": "math",
+      "prompt_sha256": "f85cdf30994b70bcba4a9fc6ae45697fb526ab6ca1f57fec9610aed08f57253d"
+    },
+    {
+      "id": "25",
+      "group": "Geometry",
+      "scorer": "math",
+      "prompt_sha256": "507315f129cc6bd024fc352643d993fefd303dc404219098d1f8bb1caaf87d21"
+    },
+    {
+      "id": "26",
+      "group": "Number Theory",
+      "scorer": "math",
+      "prompt_sha256": "248d30a35d0e509e9cd2d7f7fd950193944f42f9697ff5138aa3684e29c790cf"
+    },
+    {
+      "id": "27",
+      "group": "Combinatorics",
+      "scorer": "math",
+      "prompt_sha256": "055dcf22b844dcde7aceebcdfc0b2bd7731b7930a1642b4fc4ebdfae82a95556"
+    },
+    {
+      "id": "28",
+      "group": "Geometry",
+      "scorer": "math",
+      "prompt_sha256": "391bc4712c7e26ad34e94bbd155b72fea954a96571b7666e73e064dc458cda38"
+    },
+    {
+      "id": "29",
+      "group": "Algebra",
+      "scorer": "math",
+      "prompt_sha256": "4ed4abd55c84ed2aec95089ff342187283beaabb05189e2a735f7e8c67695c64"
+    },
+    {
+      "id": "30",
+      "group": "Geometry",
+      "scorer": "math",
+      "prompt_sha256": "7f6d0f162c94f2032480a7bb6a7a0d1d72c9181fbb8e2de98835c114a50e089e"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+Merged 8 shards into ${PROJECT_DIR}/results/offline_eval_step100/DAPO/DAPO_merged.json
+DAPO  math500/1       n= 43 pass@1=88.66% trunc= 0.87% p50/p95=1363/5584
+DAPO  math500/2       n= 90 pass@1=77.36% trunc= 0.56% p50/p95=1833/5936
+DAPO  math500/3       n=105 pass@1=69.52% trunc= 0.71% p50/p95=2553/7172
+DAPO  math500/4       n=128 pass@1=54.00% trunc= 1.56% p50/p95=3394/8201
+DAPO  math500/5       n=134 pass@1=29.48% trunc= 1.21% p50/p95=4118/7630

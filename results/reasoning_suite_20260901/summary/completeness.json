@@ -1,0 +1,408 @@
+{
+  "duplicates": [],
+  "parse_errors": [],
+  "rescored_extraction_failures": 1096,
+  "matrix": [
+    {
+      "model": "SFT-20k",
+      "dataset": "aime24",
+      "expected": 30,
+      "actual": 30,
+      "missing": [],
+      "unexpected": [],
+      "protocol_variants": 1,
+      "complete": true
+    },
+    {
+      "model": "SFT-20k",
+      "dataset": "aime25",
+      "expected": 30,
+      "actual": 30,
+      "missing": [],
+      "unexpected": [],
+      "protocol_variants": 1,
+      "complete": true
+    },
+    {
+      "model": "SFT-20k",
+      "dataset": "amc23",
+      "expected": 40,
+      "actual": 40,
+      "missing": [],
+      "unexpected": [],
+      "protocol_variants": 1,
+      "complete": true
+    },
+    {
+      "model": "SFT-20k",
+      "dataset": "beyondaime",
+      "expected": 100,
+      "actual": 100,
+      "missing": [],
+      "unexpected": [],
+      "protocol_variants": 1,
+      "complete": true
+    },
+    {
+      "model": "SFT-20k",
+      "dataset": "brumo25",
+      "expected": 30,
+      "actual": 30,
+      "missing": [],
+      "unexpected": [],
+      "protocol_variants": 1,
+      "complete": true
+    },
+    {
+      "model": "SFT-20k",
+      "dataset": "hmmt25",
+      "expected": 30,
+      "actual": 30,
+      "missing": [],
+      "unexpected": [],
+      "protocol_variants": 1,
+      "complete": true
+    },
+    {
+      "model": "SFT-20k",
+      "dataset": "minervamath",
+      "expected": 272,
+      "actual": 272,
+      "missing": [],
+      "unexpected": [],
+      "protocol_variants": 1,
+      "complete": true
+    },
+    {
+      "model": "SFT-20k",
+      "dataset": "mmlupro_stem",
+      "expected": 700,
+      "actual": 700,
+      "missing": [],
+      "unexpected": [],
+      "protocol_variants": 1,
+      "complete": true
+    },
+    {
+      "model": "SFT-20k",
+      "dataset": "olympiadbench",
+      "expected": 674,
+      "actual": 674,
+      "missing": [],
+      "unexpected": [],
+      "protocol_variants": 1,
+      "complete": true
+    },
+    {
+      "model": "SFT-20k",
+      "dataset": "scibench",
+      "expected": 692,
+      "actual": 692,
+      "missing": [],
+      "unexpected": [],
+      "protocol_variants": 1,
+      "complete": true
+    },
+    {
+      "model": "GRPO-100",
+      "dataset": "aime24",
+      "expected": 30,
+      "actual": 30,
+      "missing": [],
+      "unexpected": [],
+      "protocol_variants": 1,
+      "complete": true
+    },
+    {
+      "model": "GRPO-100",
+      "dataset": "aime25",
+      "expected": 30,
+      "actual": 30,
+      "missing": [],
+      "unexpected": [],
+      "protocol_variants": 1,
+      "complete": true
+    },
+    {
+      "model": "GRPO-100",
+      "dataset": "amc23",
+      "expected": 40,
+      "actual": 40,
+      "missing": [],
+      "unexpected": [],
+      "protocol_variants": 1,
+      "complete": true
+    },
+    {
+      "model": "GRPO-100",
+      "dataset": "beyondaime",
+      "expected": 100,
+      "actual": 100,
+      "missing": [],
+      "unexpected": [],
+      "protocol_variants": 1,
+      "complete": true
+    },
+    {
+      "model": "GRPO-100",
+      "dataset": "brumo25",
+      "expected": 30,
+      "actual": 30,
+      "missing": [],
+      "unexpected": [],
+      "protocol_variants": 1,
+      "complete": true
+    },
+    {
+      "model": "GRPO-100",
+      "dataset": "hmmt25",
+      "expected": 30,
+      "actual": 30,
+      "missing": [],
+      "unexpected": [],
+      "protocol_variants": 1,
+      "complete": true
+    },
+    {
+      "model": "GRPO-100",
+      "dataset": "minervamath",
+      "expected": 272,
+      "actual": 272,
+      "missing": [],
+      "unexpected": [],
+      "protocol_variants": 1,
+      "complete": true
+    },
+    {
+      "model": "GRPO-100",
+      "dataset": "mmlupro_stem",
+      "expected": 700,
+      "actual": 700,
+      "missing": [],
+      "unexpected": [],
+      "protocol_variants": 1,
+      "complete": true
+    },
+    {
+      "model": "GRPO-100",
+      "dataset": "olympiadbench",
+      "expected": 674,
+      "actual": 674,
+      "missing": [],
+      "unexpected": [],
+      "protocol_variants": 1,
+      "complete": true
+    },
+    {
+      "model": "GRPO-100",
+      "dataset": "scibench",
+      "expected": 692,
+      "actual": 692,
+      "missing": [],
+      "unexpected": [],
+      "protocol_variants": 1,
+      "complete": true
+    },
+    {
+      "model": "PPO-100",
+      "dataset": "aime24",
+      "expected": 30,
+      "actual": 30,
+      "missing": [],
+      "unexpected": [],
+      "protocol_variants": 1,
+      "complete": true
+    },
+    {
+      "model": "PPO-100",
+      "dataset": "aime25",
+      "expected": 30,
+      "actual": 30,
+      "missing": [],
+      "unexpected": [],
+      "protocol_variants": 1,
+      "complete": true
+    },
+    {
+      "model": "PPO-100",
+      "dataset": "amc23",
+      "expected": 40,
+      "actual": 40,
+      "missing": [],
+      "unexpected": [],
+      "protocol_variants": 1,
+      "complete": true
+    },
+    {
+      "model": "PPO-100",
+      "dataset": "beyondaime",
+      "expected": 100,
+      "actual": 100,
+      "missing": [],
+      "unexpected": [],
+      "protocol_variants": 1,
+      "complete": true
+    },
+    {
+      "model": "PPO-100",
+      "dataset": "brumo25",
+      "expected": 30,
+      "actual": 30,
+      "missing": [],
+      "unexpected": [],
+      "protocol_variants": 1,
+      "complete": true
+    },
+    {
+      "model": "PPO-100",
+      "dataset": "hmmt25",
+      "expected": 30,
+      "actual": 30,
+      "missing": [],
+      "unexpected": [],
+      "protocol_variants": 1,
+      "complete": true
+    },
+    {
+      "model": "PPO-100",
+      "dataset": "minervamath",
+      "expected": 272,
+      "actual": 272,
+      "missing": [],
+      "unexpected": [],
+      "protocol_variants": 1,
+      "complete": true
+    },
+    {
+      "model": "PPO-100",
+      "dataset": "mmlupro_stem",
+      "expected": 700,
+      "actual": 700,
+      "missing": [],
+      "unexpected": [],
+      "protocol_variants": 1,
+      "complete": true
+    },
+    {
+      "model": "PPO-100",
+      "dataset": "olympiadbench",
+      "expected": 674,
+      "actual": 674,
+      "missing": [],
+      "unexpected": [],
+      "protocol_variants": 1,
+      "complete": true
+    },
+    {
+      "model": "PPO-100",
+      "dataset": "scibench",
+      "expected": 692,
+      "actual": 692,
+      "missing": [],
+      "unexpected": [],
+      "protocol_variants": 1,
+      "complete": true
+    },
+    {
+      "model": "DAPO-100",
+      "dataset": "aime24",
+      "expected": 30,
+      "actual": 30,
+      "missing": [],
+      "unexpected": [],
+      "protocol_variants": 1,
+      "complete": true
+    },
+    {
+      "model": "DAPO-100",
+      "dataset": "aime25",
+      "expected": 30,
+      "actual": 30,
+      "missing": [],
+      "unexpected": [],
+      "protocol_variants": 1,
+      "complete": true
+    },
+    {
+      "model": "DAPO-100",
+      "dataset": "amc23",
+      "expected": 40,
+      "actual": 40,
+      "missing": [],
+      "unexpected": [],
+      "protocol_variants": 1,
+      "complete": true
+    },
+    {
+      "model": "DAPO-100",
+      "dataset": "beyondaime",
+      "expected": 100,
+      "actual": 100,
+      "missing": [],
+      "unexpected": [],
+      "protocol_variants": 1,
+      "complete": true
+    },
+    {
+      "model": "DAPO-100",
+      "dataset": "brumo25",
+      "expected": 30,
+      "actual": 30,
+      "missing": [],
+      "unexpected": [],
+      "protocol_variants": 1,
+      "complete": true
+    },
+    {
+      "model": "DAPO-100",
+      "dataset": "hmmt25",
+      "expected": 30,
+      "actual": 30,
+      "missing": [],
+      "unexpected": [],
+      "protocol_variants": 1,
+      "complete": true
+    },
+    {
+      "model": "DAPO-100",
+      "dataset": "minervamath",
+      "expected": 272,
+      "actual": 272,
+      "missing": [],
+      "unexpected": [],
+      "protocol_variants": 1,
+      "complete": true
+    },
+    {
+      "model": "DAPO-100",
+      "dataset": "mmlupro_stem",
+      "expected": 700,
+      "actual": 700,
+      "missing": [],
+      "unexpected": [],
+      "protocol_variants": 1,
+      "complete": true
+    },
+    {
+      "model": "DAPO-100",
+      "dataset": "olympiadbench",
+      "expected": 674,
+      "actual": 674,
+      "missing": [],
+      "unexpected": [],
+      "protocol_variants": 1,
+      "complete": true
+    },
+    {
+      "model": "DAPO-100",
+      "dataset": "scibench",
+      "expected": 692,
+      "actual": 692,
+      "missing": [],
+      "unexpected": [],
+      "protocol_variants": 1,
+      "complete": true
+    }
+  ],
+  "all_complete": true
+}

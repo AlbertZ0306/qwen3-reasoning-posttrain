@@ -1,0 +1,188 @@
+{
+  "dataset": "hmmt25",
+  "repository": "MathArena/hmmt_feb_2025",
+  "revision": "6fdc4277120810ff75aa22d2d5489b91f7a262a1",
+  "n_prompts": 30,
+  "records": [
+    {
+      "id": "1",
+      "group": "Number Theory",
+      "scorer": "math",
+      "prompt_sha256": "0599548ef90c07679f9155c0b2ea449cf0bfa011021f3dcb568c97105746820e"
+    },
+    {
+      "id": "2",
+      "group": "Number Theory",
+      "scorer": "math",
+      "prompt_sha256": "da5b45fda997dc49709ae8e74f7a97054aeb15be8eb9f8c16d2683f5f37b73cd"
+    },
+    {
+      "id": "3",
+      "group": "Algebra",
+      "scorer": "math",
+      "prompt_sha256": "d2c6928d82be85cfb19d408f21f81e854b30c010b2d7dfac98e567883d20ff81"
+    },
+    {
+      "id": "4",
+      "group": "Algebra",
+      "scorer": "math",
+      "prompt_sha256": "9e36e772093cd372eeb362163c9c4643aec04ca25457cd01cad47a8603a8b999"
+    },
+    {
+      "id": "5",
+      "group": "Algebra",
+      "scorer": "math",
+      "prompt_sha256": "f280922d560c6905b16cd34266c3393d6bfbc4308a103816ba367d6251475d3d"
+    },
+    {
+      "id": "6",
+      "group": "Number Theory",
+      "scorer": "math",
+      "prompt_sha256": "6c5c46572457a70ed1f6d9ad0ce032e0582462a5fc774cf7f4d622576ab20e40"
+    },
+    {
+      "id": "7",
+      "group": "Algebra",
+      "scorer": "math",
+      "prompt_sha256": "c7aa2abcbbbe63082e2b3f516744c082de441c7d72edb2f9fa3cc9c6969ccf98"
+    },
+    {
+      "id": "8",
+      "group": "Algebra",
+      "scorer": "math",
+      "prompt_sha256": "994962ab302b6db43cde747352bb506bcccacf053439777dae7ee52ac15b3c1c"
+    },
+    {
+      "id": "9",
+      "group": "Algebra, Number Theory",
+      "scorer": "math",
+      "prompt_sha256": "d6e306c4614a89d7111d426eb799ad031cddf1c0b80ce21cb909c7f810ee5a47"
+    },
+    {
+      "id": "10",
+      "group": "Algebra",
+      "scorer": "math",
+      "prompt_sha256": "4d822b73b657128e3409b08e9f7b6033ada681142bc11333485371904fbfb1d2"
+    },
+    {
+      "id": "11",
+      "group": "Combinatorics",
+      "scorer": "math",
+      "prompt_sha256": "f62449273f56c4113938ca30dde60fb18970a700c2f8569eafad5aef4b87f2ac"
+    },
+    {
+      "id": "12",
+      "group": "Combinatorics",
+      "scorer": "math",
+      "prompt_sha256": "de116dd2cac7c18888409b6b0bfd54e46bcaffacb8af05fa85d08ba263916a96"
+    },
+    {
+      "id": "13",
+      "group": "Combinatorics",
+      "scorer": "math",
+      "prompt_sha256": "2512a9ba7a4b5924072fda32d58679cb573f9cdebefdd7878ac8469513853b2f"
+    },
+    {
+      "id": "14",
+      "group": "Combinatorics",
+      "scorer": "math",
+      "prompt_sha256": "35e5ed41fd4a356503ab8b398b1388b588f72551bc89d89e81c01f2ce0054d37"
+    },
+    {
+      "id": "15",
+      "group": "Combinatorics",
+      "scorer": "math",
+      "prompt_sha256": "e103f900aaa1d05ff2d7aa86d29e62fc24a18bddfbf6556997579dbbb90f574f"
+    },
+    {
+      "id": "16",
+      "group": "Combinatorics",
+      "scorer": "math",
+      "prompt_sha256": "94b3e48ab24acfe4d765b39263ccb7936967215cb896ff33e031126a57ef0f44"
+    },
+    {
+      "id": "17",
+      "group": "Combinatorics",
+      "scorer": "math",
+      "prompt_sha256": "a6f7b1426ac39584abbcb998eea20719b2d37315f92aa7f644e2c16f040d4b09"
+    },
+    {
+      "id": "18",
+      "group": "Combinatorics",
+      "scorer": "math",
+      "prompt_sha256": "7d2bf8a412c891a5bc37646321515d86fb52f69903e680b62e7f701f52b184fe"
+    },
+    {
+      "id": "19",
+      "group": "Combinatorics, Geometry",
+      "scorer": "math",
+      "prompt_sha256": "3fb4bb93ada6effb1982ee390927b4a064603d63ae3fee1704355fb8926d96c7"
+    },
+    {
+      "id": "20",
+      "group": "Combinatorics",
+      "scorer": "math",
+      "prompt_sha256": "caaa8d40dff4a94a699189b71926eb5930da8d7e834ee43fd3e14f94de417bab"
+    },
+    {
+      "id": "21",
+      "group": "Geometry",
+      "scorer": "math",
+      "prompt_sha256": "9d6bf42d1ab991a459f1c641203ab8f7fe80354d5492343f30253bd8e9c1f21c"
+    },
+    {
+      "id": "22",
+      "group": "Geometry",
+      "scorer": "math",
+      "prompt_sha256": "91883c920aecb6bc358fb785746ce9165bac2641813743357383a3d50f0c341a"
+    },
+    {
+      "id": "23",
+      "group": "Geometry",
+      "scorer": "math",
+      "prompt_sha256": "4b408e251b329a7f3c83423904566018b85f4b4f476c010318977c042ede55ad"
+    },
+    {
+      "id": "24",
+      "group": "Geometry",
+      "scorer": "math",
+      "prompt_sha256": "4423f2b6ebfe9bc9f80ab6db1a757aff644459ff3d899f4489009fc8cabe3ecc"
+    },
+    {
+      "id": "25",
+      "group": "Geometry",
+      "scorer": "math",
+      "prompt_sha256": "ac1802a1941745307e8f0564bb311f1d837e83ef9773ba984b60d602825000a5"
+    },
+    {
+      "id": "26",
+      "group": "Geometry",
+      "scorer": "math",
+      "prompt_sha256": "fafa101cc258db6f1baac29a9032c8aa5139b8ab6bebcb9ec822a5cab4bb8c1b"
+    },
+    {
+      "id": "27",
+      "group": "Geometry",
+      "scorer": "math",
+      "prompt_sha256": "06c279c744c8872282089b03cf0a041686a6efe37ac3a83e68a403b967de8e04"
+    },
+    {
+      "id": "28",
+      "group": "Geometry",
+      "scorer": "math",
+      "prompt_sha256": "022123a39f91a2000b1574ce36138316a6a7356ae32354f19ab8a8208b8b2d89"
+    },
+    {
+      "id": "29",
+      "group": "Geometry",
+      "scorer": "math",
+      "prompt_sha256": "d5d287bf8563035c06425903363c0b0132abc31feb68de561d17db14ff001587"
+    },
+    {
+      "id": "30",
+      "group": "Geometry",
+      "scorer": "math",
+      "prompt_sha256": "4398716534673677f87319faf26163e41cc507e18c8feec6c12e79bac3e0819a"
+    }
+  ]
+}

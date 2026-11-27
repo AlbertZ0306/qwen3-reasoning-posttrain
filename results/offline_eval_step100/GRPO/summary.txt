@@ -1,0 +1,6 @@
+Merged 8 shards into ${PROJECT_DIR}/results/offline_eval_step100/GRPO/GRPO_merged.json
+GRPO  math500/1       n= 43 pass@1=90.70% trunc= 0.87% p50/p95=1308/5617
+GRPO  math500/2       n= 90 pass@1=83.19% trunc= 1.53% p50/p95=1529/6913
+GRPO  math500/3       n=105 pass@1=77.98% trunc= 5.12% p50/p95=2090/16384
+GRPO  math500/4       n=128 pass@1=68.75% trunc= 7.32% p50/p95=2880/16384
+GRPO  math500/5       n=134 pass@1=45.71% trunc=11.85% p50/p95=4786/16384
